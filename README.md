@@ -1,0 +1,63 @@
+# Informe de Presupuestos 2027 en la web · «HOLA? CANARIAS»
+
+Visor interactivo del **Informe de Presupuestos Generales de Canarias 2027** de
+ODESOCAN (Observatorio de Derechos Sociales de Canarias) y de su complemento,
+el **Suplemento «Grandes tenedores»**, preparados para publicarse en
+odesocan.org con Divi Builder.
+
+## Bloques para pegar en Divi
+
+| Archivo | Dónde va |
+|---|---|
+| [`2-pegar-en-divi/DIVI_informe_presupuestos_2027_visor.html`](2-pegar-en-divi/DIVI_informe_presupuestos_2027_visor.html) | Primer módulo **«Código de ancho completo»**: el visor del informe (112 páginas) |
+| [`2-pegar-en-divi/DIVI_suplemento_grandes_tenedores.html`](2-pegar-en-divi/DIVI_suplemento_grandes_tenedores.html) | Segundo módulo, justo debajo y en la misma sección: el suplemento (32 páginas) |
+| [`2-pegar-en-divi/plan-b/`](2-pegar-en-divi/plan-b/) | Versiones partidas, por si Divi corta algún módulo al guardarlo |
+
+Los módulos cargan las imágenes, el texto y los PDF desde
+`https://odesocan.org/wp-content/uploads/2026/12/`. Antes de pegarlos hay que
+subir a WordPress todo el contenido de
+[`1-subir-a-wordpress/`](1-subir-a-wordpress/). Si los archivos quedan en otra
+carpeta, se cambia `BASE_PRODUCCION` en `construir/contenido.py` y se
+reconstruye.
+
+Los pasos completos, con las comprobaciones después de publicar y el plan B,
+están en **[LEEME.md](LEEME.md)**.
+
+## Qué hay en el repositorio
+
+| Carpeta | Contenido |
+|---|---|
+| `1-subir-a-wordpress/` | 435 archivos para la biblioteca de medios: las páginas en WebP en tres tamaños (`hc27-…` el informe, `hc27s-…` el suplemento), el texto del informe y los dos PDF de descarga |
+| `2-pegar-en-divi/` | Los dos módulos de Divi y su plan B |
+| `3-vista-previa/` | Los dos módulos dentro de una página que imita los estilos de Divi |
+| `construir/` | Scripts, plantillas y contenido editorial para rehacerlo todo |
+| `docs/` | Nota con la decisión del modelo de presentación |
+| `LEEME.md` | Guía de publicación y mantenimiento |
+| `erratas-detectadas.md` | Erratas e incoherencias encontradas en los dos PDF |
+
+Para ver la vista previa en local:
+
+```bash
+python3 -m http.server 8727
+```
+
+Y abrir `http://127.0.0.1:8727/3-vista-previa/vista-previa-visor-2027.html`.
+
+## Rehacerlo
+
+```bash
+python3 construir/construir.py
+```
+
+Rehace los dos módulos, el texto y la vista previa, y comprueba las reglas de
+Divi: el JavaScript no puede llevar `<` ni `&`, y cada módulo termina en su
+marca de cierre (`ODC-HC27-FIN` y `ODC-HC27S-FIN`). Las opciones para
+regenerar imágenes, PDF, OCR y fichas a partir de los PDF originales de Canva
+están en el LEEME. Los PDF originales no están en el repositorio, por su
+tamaño.
+
+## Pendiente de revisión
+
+- La descripción de la portada animada del suplemento es un borrador.
+- La lista de `erratas-detectadas.md` hay que comprobarla en Canva antes de
+  corregir los PDF.

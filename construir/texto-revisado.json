@@ -1,0 +1,3919 @@
+{
+"nota": "Texto de las 112 páginas: OCR (Vision de macOS) revisado página a página contra la imagen. Bloques [tipo, texto]: h titular, s subtítulo, p párrafo, d dato, l fila de lista o ticket, n nota.",
+"paginas": [
+[
+[
+"s",
+"Edición presupuestos • 2027"
+],
+[
+"h",
+"El Gobierno invita. Tú pagas."
+],
+[
+"s",
+"El presupuesto electoral, partida a partida."
+]
+],
+[
+[
+"s",
+"Plata no es, oro tampoco. Si no sabes lo que es, aquí lo coloco"
+]
+],
+[
+[
+"l",
+"01: Un presupuesto con asiento canario, Pág. 4"
+],
+[
+"l",
+"02: Metodología, Pág. 8"
+],
+[
+"l",
+"03: Presupuesto total, Pág. 17"
+],
+[
+"l",
+"04: Vivienda, Pág. 19"
+],
+[
+"l",
+"05: Transición Ecológica, Pág. 25"
+],
+[
+"l",
+"06: Sanidad, Pág. 29"
+],
+[
+"l",
+"07: Educación, Pág. 38"
+],
+[
+"l",
+"08: Bienestar Social, Pág. 43"
+],
+[
+"l",
+"09: Sector Primario, Pág. 63"
+],
+[
+"l",
+"10: Turismo y Empleo, Pág. 72"
+],
+[
+"l",
+"11: Universidades y Ciencia, Pág. 80"
+],
+[
+"l",
+"12: Presidencia, Pág. 88"
+],
+[
+"l",
+"13: Cumplimiento y qué si se ha hecho, Pág. 102"
+]
+],
+[
+[
+"h",
+"“Un presupuesto con asiento canario”"
+]
+],
+[
+[
+"p",
+"Este informe está hecho con mala leche. La mala leche que da escuchar que algo es una prioridad y tener que buscarlo partida a partida con lupa. La mala leche que da que nos presenten las cuentas como si fueran neutrales: un presupuesto decide qué se financia, cuánto, quién recibe respuesta y quién sigue esperando. Esa decisión es política. Leerla también lo es."
+],
+[
+"s",
+"“Un presupuesto para comprarlo todo”"
+],
+[
+"p",
+"En este análisis presupuestario hemos trabajado con la documentación presupuestaria desde el año 2015 hasta el año 2027 y con las fuentes públicas que indicamos en cada apartado. Hemos contrastado las cifras y explicamos cómo las analizamos; distinguimos lo que el presupuesto asigna de lo que se ha ejecutado .Los datos tienen que poder comprobarse."
+],
+[
+"p",
+"En ODESOCAN leemos las cuentas desde los derechos sociales. Preguntamos qué prometen, a quién llegan, con qué recursos y quién se queda esperando. Porque un presupuesto no es una hoja de cálculo inocente: es una lista de prioridades. Y cuando unas partidas se inflan mientras ciertos derechos siguen a dieta, llamarlo neutralidad sería tomarnos el pelo. Este informe está hecho con rigor técnico y con mala leche. La necesaria para mirar las cifras de frente y decir lo que el lenguaje presupuestario suele disimular: cada euro que se pone aquí deja de ponerse allá. No venimos a decorar las cuentas ni a aplaudir titulares. Venimos a preguntar quién decide, quién cobra el resultado y quién acaba pagando la factura."
+],
+[
+"p",
+"Ojalá estas páginas sirvan para algo más que para estar al día: que ayuden a discutir las prioridades y a exigir explicaciones. Porque hablamos de dinero público. Del esfuerzo de toda la ciudadanía y de derechos que no deberían depender de que este año salgan bien en la foto."
+]
+],
+[
+[
+"h",
+"El presupuesto viste de social"
+],
+[
+"s",
+"¡listo para llevar!"
+],
+[
+"s",
+"Crónica de pasarela • 2024 - 2027"
+],
+[
+"s",
+"Look 01 | Archivo"
+],
+[
+"d",
+"2024"
+],
+[
+"s",
+"La culpa es del anterior..."
+],
+[
+"p",
+"“Un clásico que nunca pasa de moda”"
+],
+[
+"s",
+"Look 02 | Estreno"
+],
+[
+"d",
+"2025"
+],
+[
+"s",
+"¡Abrocharse el cinturón!"
+],
+[
+"p",
+"Porque siempre hay un agujero más con el que lucir hebilla."
+],
+[
+"s",
+"Look 03 | Repite"
+],
+[
+"d",
+"2026"
+],
+[
+"s",
+"Gestionar ahora es privatizar."
+],
+[
+"p",
+"¡No pierdas el tiempo gestionando lo que otros están dispuestos a facturar!"
+],
+[
+"s",
+"Look 04 | Campaña"
+],
+[
+"d",
+"2027"
+],
+[
+"s",
+"¡Vísteme de social!"
+],
+[
+"p",
+"¡Que hay elecciones!"
+]
+],
+[
+[
+"s",
+"Lo dijo en el Parlamento"
+],
+[
+"n",
+"20 oct 2026"
+],
+[
+"p",
+"“Estos presupuestos [...] van a ser los más altos de la historia de la democracia, pero también serán los más sociales.”"
+],
+[
+"n",
+"11 nov 2026"
+],
+[
+"p",
+"“Este presupuesto da respuesta clara a lo que la ciudadanía demanda: el fortalecimiento del Estado del Bienestar.”"
+],
+[
+"h",
+"¿El presupuesto de 2027 mejora la vida de la gente?"
+],
+[
+"p",
+"Tomamos al presidente del Gobierno de Canarias, Fernando Clavijo, por su palabra. Ahora, a mirar todas las partidas."
+],
+[
+"s",
+"Hipótesis ODESOCAN"
+],
+[
+"p",
+"El Gobierno llama bienestar a su presupuesto. Nosotras vamos a mirar si mejora la vida de la gente o la suya de cara a las elecciones de 2027."
+]
+],
+[
+[
+"h",
+"Descubre nuestra Electoralísssima"
+],
+[
+"s",
+"Metodología: ingredientes del análisis"
+],
+[
+"s",
+"01 Pan superior: “La promesa”"
+],
+[
+"p",
+"\"El más alto y el más social\", según el Gobierno."
+],
+[
+"s",
+"02 Salsa: “Estado del bienestar”"
+],
+[
+"p",
+"Garland (2014): asistencia a la vulnerabilización; prestaciones, derechos y servicios; gobierno de la economía."
+],
+[
+"s",
+"03 Lechuga y tomate: “El contraste”"
+],
+[
+"p",
+"Cuentas cruzadas con indicadores sociales, económicos y políticos: INE, ISTAC y fuentes públicas."
+],
+[
+"s",
+"04 Carne: “La distribución”"
+],
+[
+"p",
+"El gasto focalizado puede redistribuir menos. Korpi y Palme (1998)."
+],
+[
+"s",
+"05 Pan inferior: “La muestra”"
+],
+[
+"p",
+"Nueve secciones, elegidas por peso presupuestario, relevancia social y vínculo con derechos."
+],
+[
+"n",
+"Lectura: presupuesto 2027. Ejecución • Resultados trayectoria política"
+],
+[
+"s",
+"Escanea y descubre cómo no ocurre nada"
+],
+[
+"s",
+"Ñosssssssssssss"
+],
+[
+"s",
+"Más, más y más... ¡No es para menos!"
+]
+],
+[
+[
+"h",
+"Valor nutricional y calórico del análisis"
+],
+[
+"s",
+"De dónde parte nuestro análisis"
+],
+[
+"s",
+"01 “¿Sin gluten?”"
+],
+[
+"p",
+"¿Qué relación existe entre el bienestar de la población y el Estado del Bienestar en Canarias a través del presupuesto de 2027?"
+],
+[
+"s",
+"02 “¿Sin azúcares?”"
+],
+[
+"p",
+"Con Garland (2014), lo observamos en tres dimensiones: asistencia a la vulnerabilización; prestaciones, derechos y servicios; y gobierno de la economía. No miramos solo cuánto se presupuesta, sino qué se financia, cómo se ejecuta y si transforma las condiciones de vida."
+],
+[
+"s",
+"03 “¿Cuánto equivale realmente a una porción?”"
+],
+[
+"p",
+"Korpi y Palme (1998) advierten que las ayudas muy focalizadas pueden redistribuir menos que las políticas universales."
+],
+[
+"p",
+"Contrastamos esa hipótesis con la distribución de los recursos y sus resultados: no damos por hecho que el aumento del gasto equivalga a más derechos."
+],
+[
+"s",
+"04 “¿Cuántas calorías consumo si me como toda?”"
+],
+[
+"p",
+"Empleando un total de 76 indicadores, analizamos nueve secciones -equivalentes orgánicos de las consejerías y entes autónomos del Gobierno de Canarias-, elegidas por peso presupuestario, relevancia social y vínculo con los derechos."
+],
+[
+"s",
+"05 “¿Trazas de frutos secos?”"
+],
+[
+"p",
+"En cada sección examinamos el presupuesto 2027, su ejecución, los resultados según indicadores sociales, económicos y políticos, y la trayectoria de la consejería durante la legislatura. Desglosamos secciones, programas y capítulos; además de proyectos y subconceptos en las transferencias corrientes y de capital. Fuentes: INE, ISTAC, ministerios y organismos públicos."
+],
+[
+"n",
+"Canarias: Ley 11/2006; Orden de 21/07/2026 (estructura 2027); artículo 7 del proyecto de Ley 2027 para la vinculación de créditos, en trámite al cierre. Ley 9/2025: referencia de 2026. Estado: Ley 47/2003; Orden HAC/1184/2026: prórroga de los PGE 2023 para 2026"
+]
+],
+[
+[
+"s",
+"Contrastar y comprobar"
+],
+[
+"h",
+"¡Trucos para no comprar lo primero que veas!"
+]
+],
+[
+[
+"h",
+"Comparar y cruzar"
+],
+[
+"l",
+"Presupuesto 01/76: Gasto por entes"
+],
+[
+"l",
+"Se mide como: Gasto presupuestario por entes"
+],
+[
+"l",
+"Presupuesto 02/76: Ingreso por entes"
+],
+[
+"l",
+"Se mide como: Ingreso presupuestario por entes"
+],
+[
+"l",
+"Presupuesto 03/76: Gasto por secciones"
+],
+[
+"l",
+"Se mide como: Gasto presupuestario por secciones"
+],
+[
+"l",
+"Presupuesto 04/76: Ingreso por secciones"
+],
+[
+"l",
+"Se mide como: Ingreso presupuestario por secciones"
+],
+[
+"l",
+"Presupuesto 05/76: Gasto por programas"
+],
+[
+"l",
+"Se mide como: Gasto presupuestario por programas"
+],
+[
+"l",
+"Presupuesto 06/76: Ingreso por programas"
+],
+[
+"l",
+"Se mide como: Ingreso presupuestario por programas"
+],
+[
+"l",
+"Presupuesto 07/76: Gasto por capítulos"
+],
+[
+"l",
+"Se mide como: Gasto presupuestario por capítulos"
+],
+[
+"l",
+"Presupuesto 08/76: Ingreso por capítulos"
+],
+[
+"l",
+"Se mide como: Ingreso presupuestario por capítulos"
+],
+[
+"l",
+"Presupuesto 09/76: Destino a entidades privadas"
+],
+[
+"l",
+"Se mide como: Proporción presupuestaria de entidades privadas"
+],
+[
+"l",
+"Presupuesto 10/76: Destino a fundaciones y tercer sector"
+],
+[
+"l",
+"Se mide como: Proporción presupuestaria de fundaciones y entidades del tercer sector"
+],
+[
+"l",
+"Presupuesto 11/76: Destino a la administración autonómica"
+],
+[
+"l",
+"Se mide como: Proporción presupuestaria de la administración pública autonómica"
+],
+[
+"l",
+"Presupuesto 12/76: Gasto en proyectos"
+],
+[
+"l",
+"Se mide como: Gasto presupuestario en proyectos"
+]
+],
+[
+[
+"l",
+"Vivienda 13/76: Precio del alquiler"
+],
+[
+"l",
+"Se mide como: Precio por metro cuadrado de la vivienda en alquiler"
+],
+[
+"l",
+"Vivienda 14/76: Precio de compraventa"
+],
+[
+"l",
+"Se mide como: Precio por metro cuadrado de la vivienda en venta"
+],
+[
+"l",
+"Vivienda 15/76: Esfuerzo para el alquiler"
+],
+[
+"l",
+"Se mide como: Proporción de salario medio destinado a la vivienda en alquiler (desagregado)"
+],
+[
+"l",
+"Vivienda 16/76: Esfuerzo para la compra"
+],
+[
+"l",
+"Se mide como: Proporción de salario medio destinado a la vivienda en venta (desagregado)"
+],
+[
+"l",
+"Vivienda 17/76: Ahorro para la entrada"
+],
+[
+"l",
+"Se mide como: Años de ahorro para la entrada de una vivienda en venta"
+],
+[
+"l",
+"Vivienda 18/76: Demanda de vivienda"
+],
+[
+"l",
+"Se mide como: Demanda de acceso a la vivienda"
+],
+[
+"l",
+"Vivienda 19/76: Vivienda pública"
+],
+[
+"l",
+"Se mide como: Número de viviendas de titularidad pública finalizadas"
+],
+[
+"l",
+"Vivienda 20/76: Vivienda vacacional"
+],
+[
+"l",
+"Se mide como: Número de viviendas vacacionales"
+],
+[
+"l",
+"Vivienda 21/76: Vivienda vacacional"
+],
+[
+"l",
+"Se mide como: Número de plazas de viviendas vacacionales"
+],
+[
+"l",
+"Vivienda 22/76: Vivienda vacía"
+],
+[
+"l",
+"Se mide como: Número de viviendas vacías"
+],
+[
+"l",
+"Vivienda 23/76: Hacinamiento"
+],
+[
+"l",
+"Se mide como: Porcentaje de población con falta de espacio en la vivienda"
+],
+[
+"l",
+"Sanidad 24/76: Gasto sanitario público"
+],
+[
+"l",
+"Se mide como: Gasto sanitario sobre el PIB"
+],
+[
+"s",
+"Cómo comprobar que se nota en el día a día"
+],
+[
+"p",
+"Para saber si lo que hace cada consejería y el dinero que gasta se traducen en cambios en la vida de la gente, cruzamos los presupuestos con datos sociales, económicos, demográficos e institucionales."
+]
+],
+[
+[
+"l",
+"Sanidad 25/76: Listas de espera"
+],
+[
+"l",
+"Se mide como: Personas pendientes de valoración, PIA o prestación del SAAD."
+],
+[
+"l",
+"Sanidad 26/76: Personal de atención primaria"
+],
+[
+"l",
+"Se mide como: Profesionales de enfermería en atención primaria cada 1.000 habitantes"
+],
+[
+"l",
+"Sanidad 27/76: Personal de atención especializada"
+],
+[
+"l",
+"Se mide como: Profesionales de medicina especializada cada 1.000 habitantes"
+],
+[
+"l",
+"Sanidad 28/76: Privatización sanitaria"
+],
+[
+"l",
+"Se mide como: Índice de privatización del sistema sanitario (FADSP)"
+],
+[
+"l",
+"Sanidad 29/76: Morbilidad en salud mental"
+],
+[
+"l",
+"Se mide como: Prevalencia de trastornos ligados a la salud mental"
+],
+[
+"l",
+"Sanidad 30/76: Consumo de psicofármacos"
+],
+[
+"l",
+"Se mide como: Dosis diarias definidas de hipnóticos y sedantes por cada 1.000 habitantes al día"
+],
+[
+"l",
+"Sanidad 31/76: Consumo de psicofármacos"
+],
+[
+"l",
+"Se mide como: Dosis diarias definidas de antidepresivos por cada 1.000 habitantes al día"
+],
+[
+"l",
+"Sanidad 32/76: Suicidio"
+],
+[
+"l",
+"Se mide como: Tasa de suicidio por cada 100.000 habitantes"
+],
+[
+"l",
+"Educación 33/76: Abandono temprano de la educación"
+],
+[
+"l",
+"Se mide como: Población de 18-24 años que no completa secundaria superior ni continúa formándose."
+],
+[
+"l",
+"Educación 34/76: Nivel educativo de la población joven"
+],
+[
+"l",
+"Se mide como: Porcentaje de población entre 25 y 34 años con estudios universitarios o FP superior"
+],
+[
+"l",
+"Educación 35/76: Escolarización temprana"
+],
+[
+"l",
+"Se mide como: Infancias de 0 a 2 años escolarizadas en el primer ciclo de Educación Infantil"
+],
+[
+"l",
+"Educación 36/76: Juventud que ni estudia ni trabaja"
+],
+[
+"l",
+"Se mide como: Juventud que ni estudia ni trabaja entre los 15 y 29 años"
+],
+[
+"s",
+"Analizamos, indicadores de las nueve áreas presupuestarias y del conjunto del presupuesto."
+],
+[
+"p",
+"Los datos proceden de fuentes públicas y oficiales, entre ellas el Instituto Nacional de Estadística, el Instituto Canario de Estadística y distintos ministerios."
+]
+],
+[
+[
+"l",
+"Educación 37/76: Gasto público en educación"
+],
+[
+"l",
+"Se mide como: Gasto público presupuestado en educación sobre el PIB de cada comunidad"
+],
+[
+"l",
+"Educación 38/76: Transferencia indirecta a la educación privada"
+],
+[
+"l",
+"Se mide como: Estimación propia del gasto público que financia indirectamente estudios en universidades privadas."
+],
+[
+"l",
+"Bienestar social 39/76: Listas de espera"
+],
+[
+"l",
+"Se mide como: Personas pendientes de valoración, PIA o prestación del SAAD."
+],
+[
+"l",
+"Bienestar social 40/76: Prestaciones"
+],
+[
+"l",
+"Se mide como: Cuantía promedio de las prestaciones del SAAD"
+],
+[
+"l",
+"Bienestar social 41/76: Prestaciones"
+],
+[
+"l",
+"Se mide como: Porcentaje de Prestaciones Económicas para el Cuidado Familiar respecto al total"
+],
+[
+"l",
+"Bienestar social 42/76: Listas de espera"
+],
+[
+"l",
+"Se mide como: Personas pendientes de valoración, PIA o prestación del SAAD."
+],
+[
+"l",
+"Bienestar social 43/76: Participación laboral"
+],
+[
+"l",
+"Se mide como: Brecha de actividad de personas con discapacidad y sin discapacidad"
+],
+[
+"l",
+"Bienestar social 44/76: Discapacidad reconocida"
+],
+[
+"l",
+"Se mide como: Personas con grado reconocido ≥33 % por cada 1.000 habitantes."
+],
+[
+"l",
+"Bienestar social 45/76: Pobreza infantil"
+],
+[
+"l",
+"Se mide como: Riesgo de pobreza y exclusión social infantil (AROPE)"
+],
+[
+"l",
+"Bienestar social 46/76: Protección de menores"
+],
+[
+"l",
+"Se mide como: Menores desaparecidos bajo tutela del Gobierno de Canarias."
+],
+[
+"l",
+"Bienestar social 47/76: Dificultades económicas de los hogares"
+],
+[
+"l",
+"Se mide como: Porcentaje de hogares con menores y dificultades en el pago del alquiler"
+],
+[
+"l",
+"Bienestar social 48/76: Demanda de atención"
+],
+[
+"l",
+"Se mide como: Llamadas pertinentes al 016."
+],
+[
+"l",
+"Bienestar social 49/76: Brecha salarial de género"
+],
+[
+"l",
+"Se mide como: Brecha salarial de género"
+],
+[
+"l",
+"Bienestar social 50/76: Brecha de pensiones"
+],
+[
+"l",
+"Se mide como: Brecha de pensiones contributivas"
+],
+[
+"l",
+"Bienestar social 51/76: Monomarentalidad"
+],
+[
+"l",
+"Se mide como: Porcentaje de hogares monomarentales respecto al total"
+]
+],
+[
+[
+"l",
+"Bienestar social 52/76: Brecha salarial por nacionalidad"
+],
+[
+"l",
+"Se mide como: Brecha salarial de nacionalidad"
+],
+[
+"l",
+"Bienestar social 53/76: Protección internacional"
+],
+[
+"l",
+"Se mide como: Número de solicitudes de asilo"
+],
+[
+"l",
+"Bienestar social 54/76: Delitos de odio LGTBIfóbicos"
+],
+[
+"l",
+"Se mide como: Número de delitos de odio por orientación sexual e identidad de género"
+],
+[
+"l",
+"Bienestar social 55/76: Desigualdad de ingresos"
+],
+[
+"l",
+"Se mide como: Índice GINI para la medición de la desigualdad de los ingresos (desagregado)"
+],
+[
+"l",
+"Bienestar social 56/76: Desigualdad de ingresos"
+],
+[
+"l",
+"Se mide como: Índice S80/S20 para la medición de la desigualdad de los ingresos (desagregado)"
+],
+[
+"l",
+"Empleo y turismo 57/76: Jornada laboral"
+],
+[
+"l",
+"Se mide como: Número de horas trabajadas en el sector servicios al mes"
+],
+[
+"l",
+"Empleo y turismo 58/76: Empleo turístico"
+],
+[
+"l",
+"Se mide como: Porcentaje de fuerza laboral en el sector turístico"
+],
+[
+"l",
+"Empleo y turismo 59/76: Temporalidad"
+],
+[
+"l",
+"Se mide como: Porcentaje de contratos temporales respecto al total"
+],
+[
+"l",
+"Empleo y turismo 60/76: Parcialidad"
+],
+[
+"l",
+"Se mide como: Brecha de jornada parcial"
+],
+[
+"l",
+"Empleo y turismo 61/76: Llegada de turistas"
+],
+[
+"l",
+"Se mide como: Número de turistas al año"
+],
+[
+"l",
+"Empleo y turismo 62/76: Peso económico del turismo"
+],
+[
+"l",
+"Se mide como: Aportación total del turismo al PIB"
+],
+[
+"l",
+"Empleo y turismo 63/76: Oferta alojativa"
+],
+[
+"l",
+"Se mide como: Número de alojamientos turísticos"
+],
+[
+"l",
+"Empleo y turismo 64/76: Oferta alojativa"
+],
+[
+"l",
+"Se mide como: Número de plazas en alojamientos turísticos"
+],
+[
+"l",
+"Transición ecológica 65/76: Calidad del aire"
+],
+[
+"l",
+"Se mide como: Población urbana expuesta a concentraciones altas de PM10."
+],
+[
+"l",
+"Transición ecológica 66/76: Generación renovable"
+],
+[
+"l",
+"Se mide como: Energía renovable producida como proporción del total eléctrico."
+]
+],
+[
+[
+"l",
+"Sector primario 67/76: Dependencia alimentaria exterior"
+],
+[
+"l",
+"Se mide como: Balanza comercial de importaciones y exportaciones alimentarias."
+],
+[
+"l",
+"Sector primario 68/76: Empleo en el sector primario"
+],
+[
+"l",
+"Se mide como: Personas ocupadas afiliadas a los regímenes agrario y del mar."
+],
+[
+"l",
+"Sector primario 69/76: Flota pesquera"
+],
+[
+"l",
+"Se mide como: Porcentaje de flota pesquera respecto al total"
+],
+[
+"l",
+"Universidades, ciencia y cultura 70/76: Inversión en I+D"
+],
+[
+"l",
+"Se mide como: Porcentaje del presupuesto público dedicado a I+D respecto al PIB"
+],
+[
+"l",
+"Universidades, ciencia y cultura 71/76: Empleabilidad universitaria"
+],
+[
+"l",
+"Se mide como: Porcentaje de inserción laboral de las personas universitarias"
+],
+[
+"l",
+"Universidades, ciencia y cultura 72/76: Equipamiento cultural"
+],
+[
+"l",
+"Se mide como: Tasa de bibliotecas cada 10.000 habitantes"
+],
+[
+"l",
+"Universidades, ciencia y cultura 73/76: Edición de libros"
+],
+[
+"l",
+"Se mide como: Tasa de libros publicados cada 10.000 habitantes"
+],
+[
+"l",
+"Universidades, ciencia y cultura 74/76: Publicaciones científicas"
+],
+[
+"l",
+"Se mide como: Número de publicaciones en revistas científicas"
+],
+[
+"l",
+"Presidencia 75/76: Gasto en altos cargos"
+],
+[
+"l",
+"Se mide como: Gasto en altos cargos: proporción presupuestaria y distribución por consejería."
+],
+[
+"l",
+"Presidencia 76/76: Gasto en altos cargos"
+],
+[
+"l",
+"Se mide como: Gasto en altos cargos: proporción presupuestaria y distribución por consejería."
+],
+[
+"s",
+"Métodos de ahorro y gestión eficiente no compatibles con:"
+],
+[
+"n",
+"Si ha depositado su confianza en alguna de estas entidades, consulte con la almohada."
+],
+[
+"l",
+"CEOE Tenerife"
+],
+[
+"l",
+"ashotel: Asociación Hotelera y Extrahotelera de Tenerife, La Palma, La Gomera y El Hierro"
+],
+[
+"l",
+"Confederación Canaria de Empresarios (CEOE, CEPYME)"
+],
+[
+"l",
+"FEHT Las Palmas"
+]
+],
+[
+[
+"l",
+"Cupón válido por: Sanidad"
+],
+[
+"l",
+"39,3%"
+],
+[
+"l",
+"Cupón válido por: Educación, Formación Profesional, Actividad Física y Deportes"
+],
+[
+"l",
+"20,2%"
+],
+[
+"n",
+"Cartel en la foto: Cuidado recortar en educación tiene graves efectos secundarios"
+],
+[
+"l",
+"Cupón válido por: Transferencias a otras Administraciones Públicas"
+],
+[
+"l",
+"8,4%"
+],
+[
+"l",
+"Cupón válido por: Bienestar Social, Igualdad, Juventud, Infancia y Familias"
+],
+[
+"l",
+"8,3%"
+],
+[
+"l",
+"Cupón válido por: Obras públicas, Vivienda y Movilidad"
+],
+[
+"l",
+"4,4%"
+],
+[
+"n",
+"*Las proporciones han sido modificadas para facilitar la legibilidad."
+]
+],
+[
+[
+"l",
+"Cupón válido por: Universidades, Ciencia e Innovación y Cultura"
+],
+[
+"l",
+"2,8%"
+],
+[
+"l",
+"Cupón válido por: Administraciones públicas, Justicia y Seguridad"
+],
+[
+"l",
+"3,4%"
+],
+[
+"l",
+"Cupón válido por: Presidencia"
+],
+[
+"l",
+"1,8%"
+],
+[
+"l",
+"Cupón válido por: Hacienda y relaciones con la Unión Europea"
+],
+[
+"l",
+"1,3%"
+],
+[
+"l",
+"Cupón válido por: Turismo y Empleo"
+],
+[
+"l",
+"1,2%"
+],
+[
+"l",
+"Cupón válido por: Política Territorial"
+],
+[
+"l",
+"1,2%"
+],
+[
+"l",
+"Cupón válido por: Agricultura, Ganadería, Pesca y Soberanía Alimentaria"
+],
+[
+"l",
+"1,2%"
+],
+[
+"l",
+"Cupón válido por: Transición Ecológica y Energía"
+],
+[
+"l",
+"1,0%"
+],
+[
+"l",
+"Cupón válido por: Economía, Industria y Comercio"
+],
+[
+"l",
+"0,9%"
+],
+[
+"l",
+"Cupón válido por: Diversas consejerías"
+],
+[
+"l",
+"0,7%"
+],
+[
+"l",
+"Cupón válido por: Deuda pública"
+],
+[
+"l",
+"0,6%"
+],
+[
+"n",
+"Presenta estos cupones en tu administración más cercana. Válidos del 1 al 31 de enero de 2027."
+]
+],
+[
+[
+"h",
+"Visión y misión, Canarias primero."
+],
+[
+"s",
+"Quién es"
+],
+[
+"s",
+"Pablo Rodríguez Valido"
+],
+[
+"l",
+"Grupo: Coalición Canaria (CC)"
+],
+[
+"l",
+"Cargo: Consejero de Obras Públicas, Vivienda y Movilidad"
+],
+[
+"l",
+"En cargos públicos: 15 años, desde 2011"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+]
+],
+[
+[
+"s",
+"Vivienda"
+],
+[
+"h",
+"El INE encuentra las 211.000 viviendas vacías en Canarias que Alfonso Cabello había perdido de vista."
+],
+[
+"n",
+"“Nosotros hemos ido hasta a Bruselas para buscarlas... No las encontramos.”"
+],
+[
+"s",
+"Vivienda"
+],
+[
+"h",
+"Pablo Rodríguez evalúa una de las 109 viviendas entregadas en Canarias."
+],
+[
+"n",
+"Bocadillos en la foto: “Malimpriaita VPO chacho”; “De aquí iban a salir dos pero...”; “Ya...”"
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"249 millones en el presupuesto"
+],
+[
+"d",
+"26,2 millones sin ejecutar en 2025"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"53 meses sin terminar una vivienda protegida"
+],
+[
+"n",
+"ISTAC, 2026 “Estadística de viviendas libres y protegidas, iniciadas y terminadas en Canarias”"
+],
+[
+"p",
+"El ICAVI prevé contar con 249 millones de euros en 2027, un 26,1 % más que en 2026, aunque la Consejería le transferirá 8 millones menos y su aportación será de 154 millones."
+],
+[
+"n",
+"Antonio Ortega, ex director del ICAVI. Dimitió en febrero de 2026 tras ser procesado por delito contra la libertad sexual."
+],
+[
+"s",
+"¿Qué significa?"
+],
+[
+"p",
+"Se reduce en 8 millones de euros y se encomiendan a Madrid para obtener 45 millones de euros, además de 49,5 millones de euros de remanentes."
+],
+[
+"n",
+"Imagen ilustrativa del la política de vivienda del Gobierno de Canarias"
+],
+[
+"p",
+"En noviembre de 2026, el alquiler en Canarias llega a 15,32 €/m², el cuarto más caro del Estado. Desde 2013, sube un 137,5 % frente al 36,9 % del salario mediano."
+],
+[
+"p",
+"Un piso de 80 m² equivale a unos 1.226 €/mes. El 89,9 % de los hogares con necesidad de vivienda declara que podría pagar menos de 750 €/mes."
+]
+],
+[
+[
+"p",
+"En 2027, el presupuesto previsto del ICAVI aumenta un 26,1 % y la partida para fomentar vivienda protegida da un salto respecto a 2026. Pero ese crecimiento parte de una base baja y no borra lo ocurrido antes: en 2025 se modificó el presupuesto y quedaron 26,2 millones de euros sin ejecutar. Tampoco se traduce en nuevas viviendas protegidas terminadas: según el periodo recogido en este análisis, llevan 53 meses sin finalizarse."
+],
+[
+"p",
+"La distancia entre lo que se anuncia, lo que se ha ejecutado y lo que realmente incide en la vida de la gente importa, y especialmente impacta a quienes tienen menos margen para afrontar el precio de la vivienda: hogares de ingresos bajos, juventud, familias monomarentales, mayores y personas con discapacidad. El alquiler ha subido un 137,5% desde 2013, la subida del salario mediano en el mismo periodo es de 36,9%. El presupuesto crece; el derecho a una vivienda asequible sigue sin materializarse para quienes más lo necesitan."
+],
+[
+"d",
+"Recortaron 8,2 millones de euros durante 2025 y fueron capaces de mejorarlo dejando sin ejecutar 26,2 millones de euros"
+],
+[
+"p",
+"El Instituto Canario de la Vivienda (ICAVI) es el organismo autónomo del Gobierno de Canarias encargado de gestionar las competencias autonómicas en materia de vivienda."
+],
+[
+"p",
+"Es uno de los instrumentos principales con los que el Gobierno debería convertir la política de vivienda en casas, ayudas y rehabilitación efectivas."
+]
+],
+[
+[
+"p",
+"Siguiendo el modelo del Informe de Vivienda y Salud Mental de ODESOCAN (2025), estimando una capacidad de ahorro del 20% del salario mediano, una entrada del 20% del precio de la vivienda y entre un 10% al 15% adicional por gastos de compraventa. Con un precio de venta de 2.908,5€ por metro cuadrado (julio de 2025), una vivienda de 80 m² costaría 232.680€. Para afrontar al entrada y los gastos de compraventa sería necesario disponer de entre 69.804€ a 81.438€. Si una persona destinara el ahorro del 20% de su salario mediano anula (20.632 € brutos en 2024), ahorraría 4.126€ al año y necesitaría entre 16,9 a 19,7 años para acceder la compra de una vivienda, con la estimación central de 18,3 años."
+],
+[
+"p",
+"Si se toma como referencia los 24,4 años que es la edad media de emancipación en la Unión Europea (Eurostat), una persona en Canarias tendría que haber comenzado a ahorrar a los 8,1 años de edad para poder emanciparse comprando una vivienda a esa edad. Si empezará a ahorrar a los 18, completaría al entrada a los 36,3 años. Canarias se sitúa así como la tercera Comunidad Autónoma con más años de ahorro necesarios, por detrás de Baleares(22,7 años) y Madrid (20,8 años), y a gran distancia de de Extremadura (8,1 años)."
+],
+[
+"p",
+"Frente a esta realidad, el Gobierno de Canarias continúa desviando su responsabilidad, y la atención de la población a Madrid y Bruselas."
+],
+[
+"d",
+"Para pagar la entrada de una vivienda habría que comenzar a ahorrar desde los 8,1 años"
+],
+[
+"d",
+"La edad de emancipación en Canarias se eleva a los 36,3 años"
+],
+[
+"d",
+"En el resto de Europa es de 26,4 años"
+]
+],
+[
+[
+"h",
+"¿Qué es competencia de la consejería?"
+],
+[
+"s",
+"¿Lo ha cumplido?"
+],
+[
+"l",
+"Planifica una respuesta pública: NO CUMPLE"
+],
+[
+"l",
+"Construye o adquiere vivienda protegida: NO CUMPLE"
+],
+[
+"l",
+"Moviliza suelo público: NO CUMPLE"
+],
+[
+"l",
+"Protege el parque público de vivienda: NO CUMPLE"
+],
+[
+"l",
+"Hace llegar el sistema de apoyos a la vivienda y el alquiler: NO CUMPLE"
+],
+[
+"l",
+"Controla la vivienda protegida: NO CUMPLE"
+],
+[
+"l",
+"Actúa ante incumplimientos: NO CUMPLE"
+],
+[
+"l",
+"Rinde cuentas por el presupuesto: NO CUMPLE"
+],
+[
+"p",
+"A fecha de redacción del presente informe, mientras el Gobierno de Canarias continúa sin asumir las competencias en materia de vivienda, se produjeron entre enero y junio 270 lanzamientos de desahucio. Entre ellos, 160 se produjeron por motivos relacionados con el alquiler."
+]
+],
+[
+[
+"h",
+"“Renovarse o devolver”"
+],
+[
+"s",
+"Quién es"
+],
+[
+"s",
+"Mariano Hernández Zapata"
+],
+[
+"l",
+"Grupo: Partido Popular (PP)"
+],
+[
+"l",
+"Cargo: Consejero de Transición Ecológica y Energía"
+],
+[
+"l",
+"En cargos públicos: 15 años, desde 2011"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"d",
+"El Gobierno de Canarias aún está buscando 311 MILL€ de recorte presupuestario en el área de Transición Ecológica y Energía, la consejería donde siempre menos es más y más es menos."
+]
+],
+[
+[
+"d",
+"En los presupuestos de 2024 y 2025 se dejaron sin ejecutar 715 MILLONES"
+],
+[
+"p",
+"En el año 2024 gastó incluso menos de lo que se habían propuesto en un inicio, quizá por eso aún se continúa con el mantra de que cuanto más mejor, aunque no se sepa qué hacer exactamente con tanto dinero."
+],
+[
+"p",
+"La caída de 311 millones en el presupuesto total del área se corresponde con el fin de los fondos europeos que proviene del Mecanismo de Recuperación y Resiliencia que en 2026 financiaban el 69% de la consejería. Sin embargo, no sustituir con recursos autonómicos los fondos europeos que desaparecen son una decisión política del Gobierno de Canarias."
+],
+[
+"p",
+"715 millones es el equivalente a crear 67 parques eólicos como el de Agüimes, que produce anualmente 32 GWh, equivalente al consumo de 9.300 hogares. Desde Odesocan no se fomenta que haya que construir 67 parques eólicos, aunque dada la capacidad técnica de la consejería en ejecución presupuestaria no corremos ese riesgo."
+]
+],
+[
+[
+"h",
+"La descarbonización: una de las prioridades del Gobierno"
+],
+[
+"p",
+"La Estrategia Energética de Canarias 2015-2025 elaborada por el Gobierno de Canarias se propuso que el 45 % de la generación eléctrica fuera renovable, pero según datos de Red Eléctrica Española para el año 2025 dicha producción era del 22,7%, 24,2 puntos por debajo del objetivo propuesto. En el resto del Estado las renovables suponen el 55,6% de la producción, no descartamos que Madrid se haya llevado el viento y el sol."
+],
+[
+"p",
+"El Plan de Transición Energética de Canarias fija, para 2030, una generación eléctrica renovable del 60% aunque a cierre de 2025 se encontraba en el 20,8%. Esto exigiría que cada año hubiera un aumento de 7,8 puntos durante los cinco ejercicios que distan, desde el 2026 al 2030. Si el ritmo promedio entre 2015 y 2025 fue de 1,3 puntos al año llegar hasta el objetivo del 60% requeriría llegar al 2055."
+],
+[
+"s",
+"A este ritmo de ejecución, Zapata espera continuar al frente de la consejería de Transición Ecológica en el año 2055."
+],
+[
+"n",
+"Esta imagen no pretende simular los efectos futuros del envejecimiento. Se emplea únicamente con efectos ilustrativos."
+]
+],
+[
+[
+"p",
+"Se ha estimado el precio medio que pagan los hogares en Canarias a partir de los microdatos de la Encuesta de Presupuestos Familiares del INE y el año 2025, el último para el que existen registros, es la primera vez que el precio por kilovatio hora es mayor en Canarias que en el resto del Estado, incluso con la deducción al 0% del IGIC, llegando a 0,287 frente a lo 0,277 del promedio de comunidades autónomas."
+],
+[
+"p",
+"No estamos ante un modelo impositivo o de presión fiscal que presione la subida de precios. Se trata de un modelo energético con un 79,2 % de energías fósiles a través del uso de motores de ciclo combinado (42,3%), motores de diésel (20,1%), las turbinas de vapor (13,8%) y las turbinas de gas (3%). Como consecuencia, se trata de un modelo inestable a fluctuaciones del precio en el petróleo, inasequible en una comunidad con una de la 13º renta mediana del estado y una contaminación por la concentración de partículas PM10 de 20,8 µg/m³, 8 décimas por encima del límite superior propuesto por la UE para 2030."
+],
+[
+"h",
+"Ejecución del 105% en Dirección política y gobierno"
+],
+[
+"p",
+"Entre otros programas en 2025 se ejecutó un 33,2% del programa de Desarrollo Energético, el 41,6% Desarrollo Sostenible y Cambio Climático, el 97,1% de Medio Natural y el 105,1% del programa de Dirección Política y Gobierno (requería más presupuesto que el modificado), un programa destinado en su mayoría a la remuneración de altos cargos."
+],
+[
+"p",
+"Al final va a tener razón el antiguo jefe y tocayo de M. Zapata, “cuanto peor para todos, mejor”"
+]
+],
+[
+[
+"s",
+"Quién es"
+],
+[
+"s",
+"Esther Monzón Monzón"
+],
+[
+"l",
+"Grupo: Coalición Canaria (CC)"
+],
+[
+"l",
+"Cargo: Consejera de Sanidad"
+],
+[
+"l",
+"En cargos públicos: 9 años, desde 2017"
+],
+[
+"l",
+"Etiqueta pública: 84.102,48 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"p",
+"El Gobierno anuncia 386 millones más para Sanidad. Pero este incremento convive con"
+],
+[
+"d",
+"162 días de espera para ver a un especialista, una sanidad privada que sitúa a Canarias entre las comunidades con mayor privatización y una salud mental cuyo presupuesto específico apenas se deja ver."
+],
+[
+"p",
+"La pregunta NO es cuánto aumenta la cifra, la pregunta es:"
+],
+[
+"s",
+"¿Cuándo llega la atención y quién acaba pagando para no seguir esperando?"
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"4.929 millones de euros en el presupuesto"
+],
+[
+"d",
+"386 millones más respecto a 2026"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"162 días de espera para la primera cita especialista"
+],
+[
+"p",
+"La lista de espera más alta de todo el estado, 60 días por encima"
+],
+[
+"d",
+"4º puesto en privatización sanitaria (26 puntos)"
+],
+[
+"p",
+"frente a la media estatal de 21,8 puntos en el informe de FADSP"
+],
+[
+"d",
+"34% de las camas hospitalarias de Canarias en"
+],
+[
+"p",
+"centros privados, según los indicadores recogidos por FADSP"
+],
+[
+"s",
+"Otros datos"
+],
+[
+"l",
+"725 de los 770 millones de euros en transferencias a Atención Primaria son para medicalizar a la población (94%)"
+],
+[
+"l",
+"0,1% para Salud Mental mientras se consumen 200 dosis de medicamentos por minuto en Canarias"
+]
+],
+[
+[
+"h",
+"Canarias clienteliza hacia la sanidad privada"
+],
+[
+"s",
+"quien puede busca; quien no, espera."
+],
+[
+"p",
+"En Canarias, la espera media para una primera consulta con un especialista fue de 162 días en 2025. Es la cifra más alta del Estado; la media estatal fue de 102 días. Hablamos de la puerta de entrada a la atención especializada, no de la espera para una operación."
+],
+[
+"p",
+"El presupuesto de Sanidad aumenta. Pero ese aumento no borra el tiempo que una persona pasa esperando una respuesta, conviviendo con el dolor, la incertidumbre o una enfermedad que puede avanzar. El dinero cuenta; el tiempo de la gente cuando está enferma, MUCHO MÁS."
+],
+[
+"p",
+"La espera no se explica con un solo dato ni permite atribuir automáticamente toda la responsabilidad a una partida. Pero sí permite hacer una pregunta incómoda al Gobierno: si el presupuesto crece, ¿qué medidas concretas harán que la primera cita llegue antes?"
+],
+[
+"s",
+"Más presupuesto público para la sanidad privada. Y 162 días para llegar al especialista."
+]
+],
+[
+[
+"h",
+"162 días: el presupuesto no espera contigo."
+],
+[
+"s",
+"quien puede busca; quien no, espera."
+],
+[
+"p",
+"El Gobierno anuncia más dinero para Sanidad cuando más privatizada está. Canarias ocupa el cuarto puesto en el índice de la Federación de Asociaciones para la Defensa de la Sanidad Pública. En 2026 obtiene 26 puntos, frente a los 21,8 de media estatal. Esto no es un porcentaje, es una clasificación comparada que sitúa a Canarias en el grupo de cabeza."
+],
+[
+"p",
+"Y los datos que componen ese paisaje son difíciles de maquillar: el 34 % de las camas hospitalarias está en centros privados y el 7,3 % del gasto sanitario se destina a conciertos con empresas privadas. Es decir, una parte del dinero público paga asistencia prestada por el sector privado mientras la sanidad pública mantiene la espera media más alta del Estado para una primera consulta especializada: 162 días."
+],
+[
+"s",
+"Cuando esperar se vuelve costumbre, pagar para esperar menos empieza a parecer una salida."
+],
+[
+"p",
+"Esto no es una nota al pie ni una discusión técnica sobre cómo se organiza un servicio. Es una decisión sobre quién presta la atención y quién recibe recursos públicos para hacerlo. Cuando la respuesta pública llega tarde y la privada gana espacio, el acceso a la salud empieza a separarse por capacidad de pago: quien puede busca una salida; quien no, espera."
+],
+[
+"d",
+"Canarias, 4.ª en privatización sanitaria"
+],
+[
+"d",
+"26 puntos | Media estatal: 21,8"
+]
+],
+[
+[
+"h",
+"Salud mental y fármacos."
+],
+[
+"s",
+"El malestar crece, el derecho no."
+],
+[
+"p",
+"En 2023, el 29,4 % de la población canaria tenía registrado algún trastorno mental en su historia de Atención Primaria, según los datos utilizados en el análisis. ODESOCAN proyecta que en 2026 la proporción podría alcanzar el 33,5 %."
+],
+[
+"p",
+"En el presupuesto del Servicio Canario de la Salud, la salud mental no aparece como un programa propio que permita seguir de un vistazo cuánto se dedica a ella. El análisis sí identifica actuaciones concretas dentro de Atención Especializada: unos 3,8 millones de euros, alrededor del 0,1 % de los 3.345 millones del programa."
+],
+[
+"p",
+"También preocupa el patrón de consumo de medicamentos. En 2023, Canarias registró 46,8 dosis diarias definidas de hipnóticos y sedantes por cada 1.000 habitantes, por encima de la media estatal, según los datos aportados al análisis. El consumo de antidepresivos ha aumentado con más fuerza que la media desde 2010. Las proyecciones de ODESOCAN para 2026 llevan esa tendencia a una escala difícil de ignorar: el consumo de antidepresivos equivaldría a unas 197 dosis por minuto diarias."
+],
+[
+"p",
+"La pregunta no es si hay que tomar medicamentos: para muchas personas son necesarios, la pregunta es si la respuesta pública al empobrecimiento y deterioro de las condiciones de vida de la población se están silenciando con antidepresivos."
+]
+],
+[
+[
+"s",
+"El consumo de antidepresivos a cierre de 2026 será de:"
+],
+[
+"d",
+"282.494 dosis de antidepresivos diarias"
+],
+[
+"d",
+"11.711 cada hora"
+],
+[
+"d",
+"197 por minuto"
+],
+[
+"d",
+"22% más que en 2023"
+],
+[
+"s",
+"Esto supone el equivalente a que"
+],
+[
+"d",
+"1 de cada 8 personas en Canarias siguiera un tratamiento diario"
+],
+[
+"p",
+"Odesocan ha realizado una proyección de los trastornos ligados a la salud mental hasta el año 2026 en base a algoritmos de series temporales como ARIMA, ETS y Prophet. Los resultados indican que Canarias ha pasado el 29,4% al 33,5% situándose a menos de un punto porcentual de la Comunidad Valenciana, es decir:"
+],
+[
+"d",
+"1 de cada 3 personas que en el archipiélago visita la atención primaria lo hace por algún motivo relacionado con salud mental"
+]
+],
+[
+[
+"h",
+"El presupuesto vende bienestar. El sistema receta adaptación."
+],
+[
+"p",
+"El Gobierno presume de un presupuesto sanitario récord mientras miles de personas esperan para acceder a la atención y el sufrimiento crece bajo condiciones materiales que no se resuelven en una consulta: alquileres imposibles, salarios insuficientes, falta de cuidados, violencia y precariedad. Cuando esas causas se convierten en diagnósticos individuales y la respuesta se reduce a medicar, un conflicto de derechos acaba tratado como un problema privado."
+],
+[
+"p",
+"No hace falta que nadie dé una orden para que ese mecanismo tenga efectos políticos: una ciudadanía obligada a soportar el daño y a tratarse para seguir funcionando tiene menos espacio para disputar las condiciones que la enferman. Así también se fabrica un relato electoral: el Gobierno presenta millones como bienestar; la población recibe la exigencia de adaptarse."
+],
+[
+"p",
+"La privatización no ocurre únicamente cuando se deriva una prueba a una clínica privada. También se privatiza el malestar cuando un daño colectivo se convierte en una carga individual, gestionada a base de consumo farmacológico. No cuestionamos que un fármaco pueda ser necesario y aliviar sufrimiento. Cuestionamos que la receta sustituya al derecho a una vivienda, a la atención ante un desahucio, al Salario Mínimo Interprofesional, al derecho al tiempo de vida, a las políticas de gestión pública, en definitiva, a la transformación de las condiciones que hacen daño."
+]
+],
+[
+[
+"p",
+"Y aquí también hay responsabilidad profesional. Prescribir no es un trámite ni una respuesta automática: el Código de Deontología Médica establece que el personal médico debe respetar la evidencia científica y que responde de la receta. La ley reconoce a cada paciente el derecho a recibir información comprensible y decidir libremente entre las opciones clínicas disponibles."
+],
+[
+"p",
+"La pregunta que dejamos abierta al personal facultativo es directa: cuando una persona llega con un sufrimiento producido también por la pobreza, la violencia, la falta de vivienda o la sobrecarga de cuidados, ¿la receta forma parte de una atención que escucha y acompaña, o sirve para que pueda volver a soportarlo todo sin que nada cambie?"
+],
+[
+"n",
+"Cartel en la foto: Goya se sube el sueldo pero a los médicos no"
+],
+[
+"s",
+"No llamen bienestar a que la gente consiga seguir de pie"
+],
+[
+"s",
+"Si el derecho no llega y solo llega la receta, el sistema no está curando la injusticia: está pidiendo que la aguantemos y la asimilemos"
+]
+],
+[
+[
+"s",
+"Quién es"
+],
+[
+"h",
+"Hipólito (Poli) Suárez Nuez"
+],
+[
+"l",
+"Grupo: Partido Popular (PP)"
+],
+[
+"l",
+"Cargo: Consejero de Educación , Formación Profesional, Actividad Física y Deportes"
+],
+[
+"l",
+"En cargos públicos: 23 años, desde 2003"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"Más presupuesto. Menos inversión en las escuelas"
+],
+[
+"p",
+"Educación tendrá 2.533 millones de euros en 2027, un 9,4 % más que el año anterior. Pero la inversión en obras y equipamientos pasa del 5,3 % del presupuesto en 2023 al 1,7 %."
+],
+[
+"p",
+"Más dinero en el titular no significa que las aulas estén recibiendo lo que necesitan."
+],
+[
+"d",
+"1,7 % del presupuesto para inversiones reales, frente al 5,3% en 2023."
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"2.532,9 millones de euros en el presupuesto"
+],
+[
+"d",
+"218 millones más respecto a 2026"
+],
+[
+"d",
+"203,3 Millones en 16 proyectos para educación concertada en Primaria y Secundaria"
+],
+[
+"d",
+"15,9 % de abandono temprano en 2025; quinta tasa más alta."
+],
+[
+"d",
+"Hasta 235,4 M€ de educación pública previa para quienes se titulan en universidades privadas"
+],
+[
+"s",
+"Otros datos"
+],
+[
+"p",
+"Canarias dedica a Educación el 3,96 % de su PIB: 1,04 puntos menos que el 5 % comprometido y el séptimo porcentaje más alto entre las comunidades autónomas."
+],
+[
+"p",
+"Canarias a 925,5 millones de cumplir con el compromiso del 5% del PIB destinado a educación."
+]
+],
+[
+[
+"h",
+"Educación: Mucho presupuesto. ¿Y las escuelas, pa' cuándo?"
+],
+[
+"p",
+"El presupuesto educativo sube 218 millones en 2027 y alcanza los 2.533 millones. El Gobierno puede sacar la cifra a pasear como récord; el problema es lo que no cuenta ese titular: desde 2023, las obras y los equipamientos han pasado del 5,3 % al 1,7 % de la sección. Tres de cada cuatro euros siguen dedicados a personal, imprescindible para que la educación exista, pero cada vez queda menos peso para renovar centros, mejorar espacios y poner recursos materiales donde hacen falta. El presupuesto crece; la capacidad de transformar las condiciones de aprendizaje no crece al mismo ritmo."
+],
+[
+"p",
+"Tampoco se cumple el compromiso del 5 % del PIB. Canarias dedica a Educación el 3,96 % y cae del cuarto puesto autonómico que ocupaba en 2020 al séptimo. Con la previsión de PIB del Gobierno, alcanzar el 5 % exigiría unos 3.458 millones: alrededor de 925 millones más que lo presupuestado. No es una diferencia de decimales: es la distancia entre anunciar una prioridad y financiarla como tal."
+],
+[
+"p",
+"Y esa distancia se nota en las trayectorias escolares. El abandono temprano fue del 15,9 % en 2025; la media de 2023 a 2025, que reduce el vaivén de un año concreto, sitúa a Canarias en el 14,6 %, frente al 13,2 % estatal. Somos la quinta comunidad con más abandono y estamos a 6,9 puntos del objetivo europeo para 2030. Además, entre 2024 y 2025 el indicador subió 2,8 puntos. El análisis encuentra que, en la comparación entre comunidades y años, un aumento del 10 % en el gasto público por estudiante se asocia con 1,8 puntos menos de abandono. Así que el debate no se resuelve diciendo “hemos aumentado el presupuesto”: importa cuánto llega al alumnado y dónde se coloca."
+],
+[
+"n",
+"Cartel en la foto: PARA educar NECESITAMOS ¡¡ BUENAS CONDICIONES !!"
+]
+],
+[
+[
+"h",
+"Educación: Mucho presupuesto. ¿Y las escuelas, pa' cuándo?"
+],
+[
+"p",
+"El presupuesto educativo sube 218 millones en 2027 y alcanza los 2.533 millones. El Gobierno puede sacar la cifra a pasear como récord; el problema es lo que no cuenta ese titular: desde 2023, las obras y los equipamientos han pasado del 5,3 % al 1,7 % de la sección. Tres de cada cuatro euros siguen dedicados a personal, imprescindible para que la educación exista, pero cada vez queda menos peso para renovar centros, mejorar espacios y poner recursos materiales donde hacen falta. El presupuesto crece; la capacidad de transformar las condiciones de aprendizaje no crece al mismo ritmo."
+],
+[
+"p",
+"Tampoco se cumple el compromiso del 5 % del PIB. Canarias dedica a Educación el 3,96 % y cae del cuarto puesto autonómico que ocupaba en 2020 al séptimo. Con la previsión de PIB del Gobierno, alcanzar el 5 % exigiría unos 3.458 millones: alrededor de 925 millones más que lo presupuestado. No es una diferencia de decimales: es la distancia entre anunciar una prioridad y financiarla como tal."
+],
+[
+"p",
+"Y esa distancia se nota en las trayectorias escolares. El abandono temprano fue del 15,9 % en 2025; la media de 2023 a 2025, que reduce el vaivén de un año concreto, sitúa a Canarias en el 14,6 %, frente al 13,2 % estatal. Somos la quinta comunidad con más abandono y estamos a 6,9 puntos del objetivo europeo para 2030. Además, entre 2024 y 2025 el indicador subió 2,8 puntos. El análisis encuentra que, en la comparación entre comunidades y años, un aumento del 10 % en el gasto público por estudiante se asocia con 1,8 puntos menos de abandono. Así que el debate no se resuelve diciendo “hemos aumentado el presupuesto”: importa cuánto llega al alumnado y dónde le impacta."
+],
+[
+"d",
+"Canarias cae del cuarto puesto al séptimo en financiación de la educación. Con respecto a su PIB"
+]
+],
+[
+[
+"h",
+"Educación: Mucho presupuesto. ¿Y las escuelas, pa' cuándo?"
+],
+[
+"p",
+"Mientras se pide a la escuela pública que contenga el abandono y sostenga oportunidades, 203,3 millones se dirigen a centros concertados de Primaria y Secundaria a través de 16 proyectos presupuestarios."
+],
+[
+"p",
+"Las universidades privadas canarias con datos publicados registraron 2.873 titulaciones de grado y máster en 2024-2025. Para llegar hasta esos títulos, parte de ese alumnado pasó antes por aulas financiadas con dinero público. Como no hay datos publicados sobre la trayectoria escolar de cada persona titulada, estimamos esa proporción usando una referencia disponible: el 81 % de quienes se presentaron a la PAU en Canarias en 2025 procedía de centros públicos."
+],
+[
+"p",
+"Aplicando ese supuesto y el gasto medio público por estudiante, calculamos que la formación previa de ese alumnado pudo representar 117,7 millones de euros si contamos ESO y Bachillerato, o 235,4 millones si incluimos también Primaria. No son transferencias directas a las universidades privadas: es una estimación del esfuerzo público que formó a parte de quienes después obtuvieron allí sus títulos."
+],
+[
+"p",
+"Lo que incorpora sobre la mesa una pregunta incómoda: ¿quién financia las trayectorias que luego alimentan el negocio universitario privado? La escuela pública sostiene buena parte del recorrido; los centros privados pueden recoger a una parte de quienes lo completan."
+],
+[
+"s",
+"La educación pública aporta las aulas, el profesorado y los años de formación; la universidad privada cobra la matrícula cuando llega la hora de recoger el título."
+]
+],
+[
+[
+"h",
+"Educación: Mucho presupuesto. ¿Y las escuelas, pa' cuándo?"
+],
+[
+"p",
+"La contradicción queda servida: el Gobierno aumenta el presupuesto, pero reduce el peso de la inversión en centros y equipamientos; no alcanza el 5 %; Canarias sigue entre las comunidades con más abandono; y el sistema privado recibe financiación directa y se beneficia de trayectorias construidas con recursos públicos."
+],
+[
+"p",
+"Mucho presupuesto para presumir. Menos para preguntarse quién dispone de las mejores condiciones para estudiar, quién se queda atrás y quién convierte en negocio una formación que la sociedad ya ha pagado."
+],
+[
+"s",
+"Mucho presupuesto para presumir. Menos para preguntarse quién dispone de las mejores condiciones para estudiar"
+]
+],
+[
+[
+"s",
+"Quién es"
+],
+[
+"h",
+"Candelaria Delgado Toledo"
+],
+[
+"l",
+"Grupo: Coalición Canaria (CC)"
+],
+[
+"l",
+"Cargo: Consejera de Bienestar Social, Igualdad, Juventud, Infancia y Familias"
+],
+[
+"l",
+"En cargos públicos: 3 años, desde 2023"
+],
+[
+"l",
+"Etiqueta pública: 84.102,48 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"Bienestar Social estrena cifra de portada"
+],
+[
+"p",
+"1.035 millones de euros, un 23,5 % más que el año anterior. Se lleva casi un tercio de todo el aumento del presupuesto canario. Pero el dinero nuevo no se reparte por igual:"
+],
+[
+"d",
+"Casi 9 de cada 10 euros del incremento se concentran en Dependencia, mientras el presupuesto de personal sube únicamente 2.000 euros."
+],
+[
+"p",
+"Mucha cifra récord pero para saber qué cambia en la vida de la gente, toca pasar a revisar la letra pequeña."
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"1035 millones de euros en el presupuesto"
+],
+[
+"d",
+"197,3 millones más respecto a 2026"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"41,1 % de la infancia y adolescencia en Canarias está en riesgo de pobreza o exclusión. En España: 33,8 %"
+],
+[
+"d",
+"27,7 % de los hogares canarios con menores tuvo retrasos en el alquiler durante el periodo 2023-2025"
+],
+[
+"d",
+"70,5 llamadas pertinentes al 016 por cada 10.000 mujeres mayores de 16 años en 2025 (20 llamadas diarias). En España: 48,6"
+],
+[
+"s",
+"Otros datos"
+],
+[
+"p",
+"Según el IMSERSO 12.088 personas tienen aprobado el PIA de Dependencia. Esas mismas personas todavía esperan recibir la prestación."
+],
+[
+"p",
+"El 35,3 % de las prestaciones de Dependencia son ayudas económicas para cuidados en el entorno familiar: cuatro puntos por encima de la media estatal. Aunque la ley las define como excepcionales."
+]
+],
+[
+[
+"h",
+"Bienestar Social: salvar al soldado Clavijo"
+],
+[
+"p",
+"La Consejería llega a 2027 con 1.035 millones de euros, un 23,5 % más que el año anterior. El titular viene servido. Pero casi todo el crecimiento se apoya en una sola pieza: Dependencia se lleva 169,5 de los 197,3 millones nuevos. No son ocho de cada diez euros de todo el presupuesto; son casi nueve de cada diez euros del aumento."
+],
+[
+"p",
+"La apuesta da una imagen de respuesta y permite presentar una mejora de gestión con cifras grandes. Pero el resto del análisis obliga a mirar qué sostiene esa foto: el capítulo de personal apenas sube 2.000 euros; en Dependencia, 12.088 personas con el PIA aprobado siguen esperando la prestación; el programa de discapacidad crece solo 60.000 euros; y las ayudas directas a mujeres víctimas de violencia caen un 38 % desde 2023."
+],
+[
+"p",
+"La Consejería sube el volumen del presupuesto y pone Dependencia al frente del escaparate. La pregunta es si ese crecimiento está convirtiendo más derechos en atención efectiva o si está haciendo de salvavidas estadístico para una gestión que deja demasiadas respuestas en espera."
+],
+[
+"s",
+"¿Récord de resoluciones o inflación de resultados?"
+],
+[
+"p",
+"El gobierno presume de 29.803 resoluciones de discapacidad en once meses..."
+],
+[
+"p",
+"Mientras crece solo 60.000 euros en el presupuesto."
+],
+[
+"d",
+"1,09 millones de euros de desplome en ayudas directas a mujeres víctimas de violencias machistas"
+]
+],
+[
+[
+"h",
+"Bienestar Social: salvar al soldado Clavijo."
+],
+[
+"s",
+"El presupuesto crece por transferencias; la plantilla, casi por inercia."
+],
+[
+"p",
+"El 79,1 % del presupuesto de la sección se concentra en transferencias corrientes. Ese capítulo explica el 93 % del aumento de 2027. Mientras tanto, el gasto de personal apenas se mueve. La cifra global sube con fuerza, pero no muestra por sí sola más equipos, más profesionales o más atención directa."
+],
+[
+"p",
+"Aquí está la pregunta que el Gobierno de Canarias no quiere responder:"
+],
+[
+"s",
+"¿Cuánto de este récord se traduce en servicios y cuánto circula como trasferencia mientras la gente sigue esperando que el derecho llegue?"
+]
+],
+[
+[
+"h",
+"Dependencia: la gran estrategia para tapar los agujeros"
+],
+[
+"p",
+"Cuando la gestión hace aguas, se saca Dependencia al escaparate. En 2027 el programa luce 565,5 millones de euros, 169,5 millones más que en 2026. 8 de cada 10 euros nuevos de la sección, en realidad, 8,6, se concentran aquí. El Gobierno enseña la cifra, enseña las resoluciones y pide aplausos."
+],
+[
+"p",
+"La letra pequeña nos obliga a preguntar quién paga, qué servicio se presta y cuánto tarda en llegar. Porque una resolución no es una prestación en la cuenta ni una plaza disponible. En septiembre de 2026, 12.088 personas tenían el PIA aprobado y seguían esperando recibir la prestación."
+],
+[
+"p",
+"Y la propia Dirección General fijó después un compromiso mucho más concreto que contar expedientes: que al menos el 85 % de los nuevos PIA se traduzcan en una prestación o servicio efectivo en un máximo de 90 días. La pregunta ya no es cuántos papeles se resuelven: es cuántos derechos llegan a tiempo."
+],
+[
+"n",
+"Cartel en la foto: S.A.D. - LA VIOLENCIA TAMBIEN SE EJERCE PRECARIZANDO - EL S.A.D. TIENE ROSTRO DE MUJER. BASTA DE ABUSOS"
+]
+],
+[
+[
+"h",
+"Dependencia: la gran estrategia para tapar los agujeros"
+],
+[
+"p",
+"La Dirección General produce resultados; el Gobierno los convierte en escaparate. Pero cuando esos resultados generan obligaciones económicas, prestaciones reconocidas, retroactividad y devengos, la cuantificación presupuestaria parece ir detrás."
+],
+[
+"p",
+"El presupuesto aumenta con fuerza, sí; pero el análisis atribuye una parte sustancial del crecimiento a financiación estatal y muestra que el aumento se canaliza sobre todo mediante transferencias."
+],
+[
+"p",
+"El Gobierno Canario puede presentar como hazaña propia un sistema que también necesita que el Estado ponga más dinero. El propio debate presupuestario atribuye buena parte del crecimiento a nuevas aportaciones estatales."
+],
+[
+"p",
+"Si, como sostiene el análisis, Hacienda viene frenando de forma reiterada la cobertura de esas obligaciones, no estamos ante una simple demora administrativa: estamos ante un Gobierno que aplaude la resolución del expediente y regatea el cumplimiento material del derecho que se resuelve en el propio expediente."
+],
+[
+"s",
+"Y aquí aparece la zancadilla: se premia a la Dirección General por agilizar la tramitación de expedientes, mientras la financiación no aumenta de forma proporcional al coste de hacer el derecho efectivo."
+]
+],
+[
+[
+"h",
+"Dependencia: la gran estrategia para tapar los agujeros"
+],
+[
+"p",
+"La salida presupuestaria más cómoda es conocida: la PECEF, una transferencia económica para cuidados en el entorno familiar. En Canarias representa el 35,3 % de las prestaciones, por encima de la media estatal, aunque la ley la define como excepcional frente a los servicios profesionales."
+],
+[
+"p",
+"La ayuda media de grado III llega a 429 euros mensuales. El cheque puede aparecer en la estadística como prestación reconocida; no crea por sí solo plazas, equipos ni horas de atención profesional. El coste del cuidado que no organiza la Administración vuelve a casa, junto con la responsabilidad de sostenerlo."
+],
+[
+"p",
+"Así, Dependencia sirve de salvavidas político por partida doble: aporta el gran aumento presupuestario y produce el relato de que la maquinaria funciona. Pero el resultado no puede medirse solo por expedientes resueltos ni por crédito anunciado."
+],
+[
+"p",
+"En noviembre, el ISTAC registró 106.961 prestaciones reconocidas y 91.360 efectivas: la distancia entre ambas cifras todavía era de 15.601 prestaciones. No son personas, una persona puede tener más de una prestación, pero sí muestran que reconocer y hacer efectivo siguen siendo dos momentos distintos."
+],
+[
+"s",
+"La Dirección General resuelve. Hacienda pone el límite. La familia o apoyos, si hay, pone los cuidados. El Gobierno pone la foto."
+],
+[
+"d",
+"Por cada décima más del PIB que una comunidad dedica a Dependencia, desaparece el número de PECEF en 1,5 puntos."
+],
+[
+"n",
+"Cartel en la foto: VENGO A POR TI Y NO PARA TU CASA. AYUDA A DOMICILIO = DERECHOS Y DIGNIDAD"
+]
+],
+[
+[
+"h",
+"Dependencia: la gran estrategia para tapar los agujeros"
+],
+[
+"p",
+"Por cada décima de PIB que una comunidad dedica de más a Dependencia, el peso de las prestaciones para cuidar en casa, las PECEF, baja 1,5 puntos. Dicho de otra manera, a más dinero se invierte en Dependencia por el Gobierno menos cuidados familiares o de entornos están sostenidos con mucho peso en los hombros de las unidades convivenciales y existe una corresponsabilidad real de la Administración. Canarias sigue por encima: las PECEF representan el 35,3 % de las prestaciones, frente al 31,4 % estatal."
+],
+[
+"p",
+"La PECEF puede ayudar a una familia. El problema es convertirla en sustituto de servicios profesionales. Es la fórmula barata para el presupuesto porque la parte que no paga la Administración la pone las familias: horas de cuidado, renuncias laborales y desgaste. Y ese trabajo recae, en su mayoría, sobre las mujeres."
+],
+[
+"p",
+"Cuando el propio Gobierno limita a la Dirección General de Dependencia y le pone techo al gasto, puede presumir de expedientes resueltos mientras frena los recursos necesarios para que el derecho llegue de verdad."
+],
+[
+"p",
+"Entonces la gente paga la dependencia tres veces: con sus impuestos, para sostener una Administración que debería garantizar los cuidados; con su salario y su autonomía, cuando una mujer abandona el empleo para cuidar; y con su salud, cuando el agotamiento se convierte en un problema individual que se medica mientras las condiciones que lo producen siguen intactas."
+],
+[
+"p",
+"En definitiva, esto es esclavizar a las mujeres para que el Gobierno no asuma el coste del cuidado. Las mujeres cuidadoras sostienen la Dependencia en Canarias; el Gobierno se atribuye las resoluciones."
+],
+[
+"s",
+"Las mujeres cuidadoras sostienen la Dependencia en Canarias; el Gobierno se atribuye las resoluciones."
+],
+[
+"n",
+"Cartel en la foto: MI TRABAJO NO TIENE HORARIO NI SALARIO PERO ES NECESARIO. PLATAFORMA ESTATAL CUIDADORAS PRINCIPALES"
+]
+],
+[
+[
+"h",
+"Dependencia: resolver a contracorriente"
+],
+[
+"s",
+"Cuerpo a tierra que vienen los nuestros."
+],
+[
+"p",
+"Nos detenemos aquí para hacer el verdadero análisis del programa de la Dirección General de Dependencia."
+],
+[
+"p",
+"¿Por qué siempre es insuficiente? ¿Por qué esta lectura crítica constante? ¿Por qué nunca parece responder a la necesidad de la población?"
+],
+[
+"p",
+"Vamos a responder a estas preguntas de manera clara de una vez por todas. La Dirección General de Dependencia a cargo de Dña. Concepción Ramírez Cuélliga ha pillado por sorpresa a su propio Gobierno."
+],
+[
+"p",
+"Sí... El relato histórico de la gestión siempre se ha basado en que el presupuesto nunca era suficiente para pagar la gestión pendiente. Es decir, el presupuesto no incrementaba porque la gestión no acompañaba el aporte necesario. Mientras esa constante se mantenía, la Administración podía continuar el relato de “estamos en ello”."
+],
+[
+"s",
+"¿Entonces qué ha cambiado?"
+],
+[
+"p",
+"Sin profundizar en una valoración sobre fórmulas de gestión, esta dirección, ha resuelto contra pronóstico de su propio Gobierno los tiempos de resolución de expedientes. Incidimos en esta cuestión dado que, es este mismo, quien coarta el crecimiento de la gestión de la Dirección General que emplean para salvar la gestión de una consejería fallida."
+]
+],
+[
+[
+"h",
+"Dependencia: resolver contracorriente"
+],
+[
+"s",
+"Cuerpo a tierra que vienen los nuestros."
+],
+[
+"p",
+"El Gobierno de Canarias ha condenado a la infrafinanciación y el techo de gasto la capacidad de gestión de la Dirección General como freno a mano del crecimiento presupuestario que conllevaría continuar la gestión célere de las actuaciones de la dependencia."
+],
+[
+"p",
+"Esto sitúa el objetivo en una contradicción histórica, este Gobierno, no tiene ninguna intención de invertir en una gestión estructural de la dependencia, incluso cuando esto limite la capacidad de actuación de su propia dirección política."
+],
+[
+"p",
+"Si bien, casi dos décadas de gestión deficiente de la dependencia han empujado a que el relato del área sea casi en exclusiva el número de las resoluciones y la ya conocida públicamente como “batalla de cifras”, la Dirección General de Dependencia representa mucho más que su función en prestaciones. Sin embargo, la representación presupuestaria de financiarse el resto de cometidos funcionales acabaría resultando en un presupuesto que el Ejecutivo no está dispuesto a asumir."
+],
+[
+"p",
+"Podemos afirmar, que la Dirección General se encuentra limitada por políticas presupuestarias de contención dirigidas a no estabilizar y/o normalizar un presupuesto que a todas luces está fuera de las pretensiones de un Gobierno que afirma como prioridad lo que no está dispuesto a financiar cuando ostenta “más presupuesto que nunca”."
+]
+],
+[
+[
+"h",
+"Dependencia: resolver contracorriente"
+],
+[
+"s",
+"Cuerpo a tierra que vienen los nuestros."
+],
+[
+"p",
+"En definitiva, estamos ante una forma de Gobierno que considera la dependencia como una bolsa de prestaciones, que efectivas o no, debe mantenerse en ese modelo para no afectar lo que consideran realmente prioritario."
+],
+[
+"p",
+"El sistema de cuidados actual, es garantía de sostenimiento de un modelo económico que experimentará cada vez más Pensiones No Contributivas, crecimiento de listas en servicios sociales, saturación en centros de atención primaria, consumo de tratamientos farmacológicos y un estancamiento de los sectores productivos no dirigidos al turismo."
+],
+[
+"p",
+"No estamos ante un problema de gestión irresponsable, estamos ante una forma de Gobierno que conoce perfectamente los resultados de crear dependencia para hacer depender más que nunca a la población de un sistema de reparto por goteo."
+],
+[
+"s",
+"La verdadera pregunta es:"
+],
+[
+"s",
+"¿Durante cuánto tiempo están dispuestos a contener una Dirección General a contracorriente?"
+]
+],
+[
+[
+"h",
+"Discapacidad: “el milagro”."
+],
+[
+"s",
+"La Administración ha descubierto que puede mejorar sus estadísticas mucho antes que la vida de las personas. Y, en vísperas electorales, el orden de los factores importa."
+],
+[
+"p",
+"El Gobierno de Canarias llega al último presupuesto de la legislatura presumiendo de haber multiplicado su capacidad para resolver expedientes de discapacidad."
+],
+[
+"p",
+"La consejera de Bienestar Social, Candelaria Delgado, anunciaba el 9 de diciembre de 2026 que, en apenas once meses, se habían emitido 29.803 resoluciones, un 75 % más que durante todo el año anterior."
+],
+[
+"p",
+"Una noticia extraordinaria para una comunidad autónoma que llegó a tener a personas esperando alrededor de cuatro años para ser valoradas en Tenerife. Decidimos buscar semejante entusiasmo en los presupuestos. Nos costó bastante encontrarlo."
+],
+[
+"p",
+"El programa de Atención a Personas con Discapacidad (231N) dispondrá de 67.801.406 euros en 2027, exactamente 60.000 euros más que en 2026. Un incremento del 0,09 %."
+],
+[
+"d",
+"Presupuestado 2027: 67,8,4M"
+],
+[
+"d",
+"Desde 2023: -4,6%"
+],
+[
+"d",
+"Incremento en 2027: 60mil"
+],
+[
+"d",
+"Resoluciones: ¿+75%? Comprobamos"
+],
+[
+"d",
+"Por cada cien euros que tenía el programa, el Gobierno incorpora nueve céntimos."
+]
+],
+[
+[
+"p",
+"La capacidad adquisitiva acumulada durante la legislatura, según nuestro análisis, se ha reducido un 4,6 %. Mientras tanto, las transferencias corrientes, que financian buena parte de los servicios y actuaciones del área, incluso retroceden ligeramente respecto al ejercicio anterior. Pero cuando abrimos el presupuesto encontramos una operación bastante más interesante:"
+],
+[
+"p",
+"La memoria presupuestaria identifica esos 4,32 millones con el refuerzo de los equipos encargados del reconocimiento y revisión del grado de discapacidad, mediante un contrato programa vinculado al Fondo Social Europeo Plus."
+],
+[
+"p",
+"Es decir, la partida destinada a ese refuerzo prácticamente se triplica mientras el conjunto del programa permanece congelado."
+],
+[
+"s",
+"El Gobierno ha encontrado dinero para acelerar la maquinaria que produce resoluciones."
+],
+[
+"s",
+"El presupuesto destinado al conjunto de la atención a las personas con discapacidad recibe nueve céntimos adicionales por cada cien euros."
+],
+[
+"l",
+"Bienes y Servicios: 2026: 9,88M; 2027: 9,88M"
+],
+[
+"l",
+"Transferencias corrientes: 2026: 55,11M; 2027: 55,07M"
+],
+[
+"l",
+"Inversiones reales: 2026: 2,28M; 2027: 5,15M"
+],
+[
+"l",
+"Contrato programa: 2026: 1,50M; 2027: 4,32M"
+],
+[
+"l",
+"Presupuesto total: 2026: 67,74M; 2027: 67,80M"
+],
+[
+"p",
+"Y esta diferencia importa. Porque reconocer administrativamente una discapacidad es apenas la puerta de entrada a una serie de derechos. Una puerta que sirve de bastante poco cuando detrás siguen faltando servicios, apoyos, accesibilidad y oportunidades para desarrollar una vida autónoma."
+]
+],
+[
+[
+"h",
+"Discapacidad: unas cuentas con vida propia."
+],
+[
+"p",
+"Hay una costumbre particularmente molesta cuando se analizan los discursos del Gobierno de Canarias. Comprobarlos."
+],
+[
+"p",
+"En noviembre de 2026, el Instituto Canario de Estadística publicaba que el número de personas valoradas con expediente activo de discapacidad había aumentado un 4,3 % entre 2023 y 2024."
+],
+[
+"p",
+"Unas semanas después, la consejera anunciaba un incremento del 75 % en las resoluciones emitidas durante 2026 respecto a 2025."
+],
+[
+"p",
+"Ambas cifras miden cuestiones diferentes y corresponden a periodos distintos. Una contabiliza personas con expedientes activos y la otra contabiliza resoluciones administrativas."
+],
+[
+"p",
+"Así que decidimos comparar al Gobierno de Canarias con una fuente que difícilmente podría acusar de partidista."
+],
+[
+"p",
+"El pasado parece haberse convertido en una variable bastante flexible."
+],
+[
+"p",
+"En febrero, la Consejería aseguraba haber emitido 17.265 resoluciones durante 2025. En diciembre, las cuentas utilizadas para anunciar su récord reducen esa misma cifra a 17.028."
+],
+[
+"p",
+"Por el camino han desaparecido 237 resoluciones de la comparación. Con el dato publicado en febrero, el incremento sería del 72,6 %. Con el utilizado en diciembre, alcanza el 75 %."
+],
+[
+"p",
+"Incluso dentro del comunicado de febrero encontramos dos cifras distintas para 2023. El encabezado habla de 6.295 resoluciones y el cuerpo de la noticia de 6.345. En diciembre ya eran 6.401."
+],
+[
+"p",
+"Puede existir una depuración estadística, una actualización de registros o una modificación de los criterios de contabilización. Lo que seguimos esperando es que la Consejería explique cuál."
+]
+],
+[
+[
+"s",
+"Resulta bastante peculiar que una Administración capaz de incorporar inteligencia artificial a sus procedimientos encuentre tantas dificultades para mantener una misma cifra sobre un ejercicio presupuestario cerrado."
+]
+],
+[
+[
+"h",
+"Discapacidad: la fábrica de las resoluciones."
+],
+[
+"p",
+"Para comprender el espectacular crecimiento de la productividad administrativa tuvimos que salir del presupuesto y entrar en los contratos públicos."
+],
+[
+"p",
+"El 29 de abril de 2025, Bienestar Social, adjudicó a Accenture un contrato para implantar tecnologías destinadas a agilizar la gestión de los expedientes de discapacidad y desarrollar un sistema de análisis global de la actividad del área."
+],
+[
+"p",
+"El contrato, financiado con fondos europeos Next Generation, asciende a 333.995,46 euros."
+],
+[
+"p",
+"Entre las actuaciones previstas encontramos sistemas de inteligencia artificial, clasificación de expedientes, reconocimiento de patrones, análisis automatizado de documentos y automatización de tareas administrativas."
+],
+[
+"p",
+"La documentación técnica también permite conocer una fase del procedimiento denominada despistaje, en la que se examina la información disponible y se identifican, entre otras cuestiones, los expedientes susceptibles de recibir atención prioritaria."
+],
+[
+"p",
+"Todo ello se integra en un funcionamiento administrativo en el que intervienen aplicaciones como PLEYONE y BAREDI, esta última vinculada al cálculo del grado de discapacidad a partir de las valoraciones profesionales."
+],
+[
+"p",
+"Tres meses después de aquella adjudicación, el Gobierno aprobó el Decreto-ley 4/2025, de 29 de julio, que introdujo un procedimiento específico para reconocer determinados grados de discapacidad a partir de patologías y criterios documentales previamente establecidos."
+],
+[
+"s",
+"¿Qué ocurre cuando coinciden la presión política por reducir las listas de espera, la automatización de los expedientes y una modificación normativa que facilita determinadas valoraciones sin exploración presencial?"
+]
+],
+[
+[
+"h",
+"Discapacidad: la fábrica de las resoluciones."
+],
+[
+"s",
+"Disculpe, su vida no aparece en el informe médico."
+],
+[
+"p",
+"Supongamos que dos mujeres presentan exactamente el mismo diagnóstico. Una vive en una vivienda adaptada, dispone de transporte accesible, cuenta con apoyos familiares y tiene recursos económicos suficientes para contratar determinados servicios."
+],
+[
+"p",
+"La otra vive de alquiler en un tercer piso sin ascensor, en un municipio rural, sin transporte adaptado, con una pensión insuficiente y dependiendo de una hija que ha tenido que reducir su jornada laboral para atenderla."
+],
+[
+"p",
+"Sus informes médicos podrían parecerse muchísimo. Sus posibilidades de vivir con autonomía, bastante menos. Precisamente por eso la legislación estatal establece un modelo biopsicosocial de valoración de la discapacidad. Obliga a examinar las limitaciones funcionales, las dificultades para participar en la sociedad y las barreras que existen en el entorno habitual de la persona."
+],
+[
+"p",
+"También exige la intervención de equipos multiprofesionales integrados por profesionales de los ámbitos sanitario y social. La discapacidad también se construye en una vivienda inaccesible, en una guagua a la que resulta imposible subir, en un puesto de trabajo sin adaptar y en unos servicios públicos que llegan tarde o directamente nunca llegan."
+],
+[
+"p",
+"Una valoración que se limita a clasificar enfermedades convierte la discapacidad en circunstancias administrativamente invisibles."
+]
+],
+[
+[
+"h",
+"Discapacidad: la fábrica de las resoluciones."
+],
+[
+"s",
+"Disculpe, su vida no aparece en el informe médico."
+],
+[
+"p",
+"Y cuanto mayor sea la dependencia de los informes aportados, mayor será también la ventaja de quienes pueden permitirse especialistas privados, asesoramiento jurídico, informes complementarios y tiempo para enfrentarse a la burocracia. La pobreza dificulta incluso la posibilidad de demostrar las consecuencias de la propia pobreza sobre la discapacidad."
+],
+[
+"p",
+"Esto es especialmente preocupante en personas con discapacidad psicosocial, intelectual, enfermedades fluctuantes, dificultades de comunicación o patologías cuya repercusión cotidiana resulta difícil de recoger en un informe clínico."
+],
+[
+"s",
+"Un ascensor averiado puede determinar si una persona sale de su casa. Curiosamente, rara vez aparece en una resonancia magnética."
+]
+],
+[
+[
+"h",
+"Discapacidad: la fábrica de las resoluciones."
+],
+[
+"s",
+"Disculpe, su vida no aparece en el informe médico."
+],
+[
+"p",
+"El Gobierno de Canarias ha encontrado una fórmula para acelerar el reconocimiento de la discapacidad incorporando inteligencia artificial, sistemas de clasificación documental y un procedimiento que permite reconocer determinados grados sin una exploración presencial."
+],
+[
+"p",
+"En su carrera por fabricar resultados, ha vaciado el propio modelo biopsicosocial de valoración, reduciendo a un diagnóstico médico lo que también depende de la vivienda, los ingresos, la autonomía, los apoyos y las barreras que encuentra cada persona para desarrollar su vida. Algo que según informe, el propio Consejo Consultivo de Canarias ya advirtió alegando deficiencias jurídicas de este procedimiento."
+],
+[
+"p",
+"Y aquí reside la perversidad del modelo. Si la Administración resuelve sin conocer suficientemente tu realidad, eres tú quien tendrá que conseguir nuevos informes, presentar reclamaciones y, llegado el caso, acudir a los tribunales para corregir su valoración. Quienes dispongan de dinero, tiempo y apoyos tendrán más posibilidades de defenderse. Quienes carezcan de ellos podrán acabar resignándose a una discapacidad administrativamente infravalorada."
+],
+[
+"p",
+"El Gobierno se apunta la resolución, la ciudadanía asume el coste de corregirla y la desigualdad decide quién consigue reclamar. Una extraordinaria fórmula de rentabilidad electoral. La Consejería puede celebrar el expediente resuelto mucho antes de que la persona consiga ejercer su derecho."
+]
+],
+[
+[
+"h",
+"Infancia y familia: vuelta al punto de partida."
+],
+[
+"s",
+"Control: Cortar y pegar."
+],
+[
+"p",
+"El programa de Infancia y Familia crece un 25,1 % en 2027 y llega a 82,8 millones de euros. Suena a gran apuesta hasta mirar de dónde viene: en 2023 tenía 83,2 millones."
+],
+[
+"p",
+"Tras dos años de recortes, el presupuesto vuelve casi a la misma cifra nominal, pero, con la inflación, compra un 10,5 % menos."
+],
+[
+"s",
+"Mucha celebración para regresar al mismo sitio con menos dinero real."
+],
+[
+"p",
+"¿A dónde va la subida? Casi todo el incremento se concentra en contratos de bienes y servicios: esa partida pasa de 16 a 33,2 millones, pero el presupuesto no detalla suficientemente qué se va a contratar. Mientras la gran partida crece sin explicar con claridad qué compra, algunas atenciones concretas se encogen:"
+],
+[
+"l",
+"Prestaciones para acogimiento familiar: de 9,4M a 6,9M"
+],
+[
+"l",
+"Atención especializada a menores con discapacidad intelectual: de 1,1M a 90mil"
+],
+[
+"l",
+"Atención a menores con problemas de conducta: de 700mil a 90mil"
+]
+],
+[
+[
+"h",
+"Infancia y familia: vuelta al punto de partida."
+],
+[
+"s",
+"El capítulo de contratos se infla; los apoyos identificables adelgazan."
+],
+[
+"p",
+"Y el contexto no es precisamente para descorchar la botella: en 2025, el 41,1 % de la población menor de edad estaba en riesgo de pobreza o exclusión social, siete puntos por encima de España."
+],
+[
+"p",
+"La vivienda también pasa factura. Entre 2023 y 2025, el 27,7 % de los hogares con menores que viven de alquiler tuvo retrasos en el pago: frente al 19,2 % estatal, el dato más alto entre las comunidades con información comparable."
+],
+[
+"p",
+"Si se cuentan todos los hogares con menores, alquilen o no, los retrasos afectan al 7,7 %, frente al 4,9 % en España."
+],
+[
+"s",
+"El Gobierno anuncia una subida del 25,1 %. La infancia recibe un presupuesto que apenas vuelve al de 2023, contratos cuyo destino no se explica y recortes en apoyos concretos."
+]
+],
+[
+[
+"h",
+"Igualdad en pausa. La violencia, no."
+],
+[
+"p",
+"El Instituto Canario de Igualdad tendrá 14,75 millones de euros en 2027, exactamente lo mismo que en 2026. La sección de Bienestar Social de la que depende, mientras tanto, crece un 23,5 %. El ICI casi duplicó su presupuesto entre 2015 y 2023, pero en esta legislatura perdió un 5,3 % en 2024, se quedó prácticamente igual en 2025 y recuperó en 2026 el nivel de 2023. En euros corrientes parece que volvió al punto de partida; descontada la inflación acumulada, dispone de un 8,2 % menos de capacidad de gasto real."
+],
+[
+"p",
+"El presupuesto del organismo depende casi por completo de la propia Consejería: el 93 % de sus ingresos llega mediante esa transferencia. No es una institución con grandes recursos propios que pueda compensar el estancamiento por otra vía. Si la Consejería no aumenta su aportación, el ICI tampoco puede ampliar su capacidad."
+],
+[
+"p",
+"Y eso ocurre en un territorio donde el 016 registró 7.359 llamadas pertinentes en 2025: 70,5 por cada 10.000 mujeres de 16 años o más, frente a 48,6 en el conjunto del Estado. Canarias quedó en segundo lugar por tasa. Entre enero y octubre de 2026 hubo 6.831 llamadas, un 11,7 % más que en el mismo periodo del año anterior."
+],
+[
+"p",
+"Las llamadas no equivalen a mujeres distintas ni permiten medir por sí solas toda la violencia machista; sí muestran demanda de atención. Ante esa señal, el Gobierno ha elegido mantener congelado el presupuesto del organismo responsable de las políticas de igualdad y contra las violencias machistas."
+],
+[
+"s",
+"Ante 6.831 llamadas al 016 en 2026, el Gobierno de Canarias ha congelado el presupuesto del ICI."
+],
+[
+"n",
+"Cartel en la foto: Tu negacionismo es complicidad"
+]
+],
+[
+[
+"h",
+"Igualdad en pausa. La violencia, no."
+],
+[
+"p",
+"La forma de gastar también se ha desplazado. Las transferencias corrientes, el dinero que el ICI transfiere para sostener servicios, centros y actuaciones, han bajado un 10,6 % desde 2023. En cambio, los gastos en bienes y servicios se han multiplicado por 3,4, hasta alcanzar 2,40 millones. Dentro de ese capítulo, «otros trabajos realizados por empresas» suma 1,6 millones, pese a que esa línea no aparecía en 2023."
+],
+[
+"p",
+"La red insular de servicios y centros de atención a la violencia de género absorbe el 56 % del presupuesto del ICI y mantiene prácticamente su importe. Las cuatro ayudas económicas directas a mujeres víctimas, empleo, asistencia integral, emergencias y violencias sexuales, siguen otro camino: sumaban 2,87 millones en 2023, bajaron a 2,33 millones en 2026 y quedan en 1,78 millones en 2027. Son 1,09 millones menos que al inicio de la legislatura: una caída del 38 %."
+],
+[
+"p",
+"La ayuda para el empleo se reduce a la mitad entre 2026 y 2027. La línea de apoyo a víctimas de violencias sexuales aumenta, pero ese incremento responde a una obligación legal y no compensa la caída del conjunto. Y aparece una transferencia de 300.000 euros al Estado con la denominación «Reintegro PEVG 2025». La etiqueta indica una devolución de fondos vinculados al Pacto de Estado."
+],
+[
+"s",
+"El Gobierno de Canarias devuelve 300.000€ de los fondos del Pacto de Estado de Violencia de Género"
+]
+],
+[
+[
+"h",
+"Igualdad en pausa. La violencia, no."
+],
+[
+"p",
+"En 2024, el presupuesto inicial del ICI se modificó al alza en 14,4 millones, más que duplicando la dotación inicial. Aun así, el organismo ejecutó el 77,1 % del presupuesto definitivo."
+],
+[
+"p",
+"En 2025 volvió a partir de una cifra inicial parecida, recibió 8,9 millones en modificaciones y ejecutó el 80,9 %."
+],
+[
+"p",
+"Según los cálculos del análisis, quedaron sin ejecutar unos 10,7 millones entre ambos ejercicios, el equivalente al 78,1 % de un presupuesto anual ordinario del ICI. No hablamos de dinero que nunca estuvo disponible: hablamos de créditos incorporados al presupuesto definitivo que no se convirtieron en gasto ejecutado. En igualdad, el Gobierno amplió el presupuesto sobre el papel y dejó una parte importante sin gastar."
+],
+[
+"s",
+"El Instituto Canario de Igualdad deja sin ejecutar 10,7 millones de euros entre 2024 y 2025"
+],
+[
+"s",
+"Equivalente al 78,1% de un presupuesto anual del ICI"
+],
+[
+"n",
+"Hay puestos que ocupan titulares y hay titulares que ocupan puestos. En Canarias, también."
+]
+],
+[
+[
+"h",
+"Igualdad en pausa. La violencia, no."
+],
+[
+"p",
+"Canarias presenta una brecha salarial anual del 6,3 %, la más baja de las comunidades autónomas. Pero esa cifra no cuenta toda la historia: el salario medio de los hombres canarios es un 19 % inferior al de los hombres del conjunto del Estado, mientras que el de las mujeres canarias es un 10 % inferior al de las españolas."
+],
+[
+"p",
+"Parte de la brecha menor se explica porque aquí también cobran menos los hombres. La igualdad estadística puede mejorar porque cae el suelo salarial, no porque las mujeres hayan alcanzado salarios dignos."
+],
+[
+"p",
+"Algo parecido sucede con las pensiones contributivas. La brecha canaria es del 22,6 %, menor que la estatal, del 30,4 %. Pero la pensión media de los hombres canarios es de 1.424 euros, un 13 % menos que la media masculina estatal. La de las mujeres es de 1.101 euros, también por debajo de los 1.144 euros de media estatal. Una brecha menor no elimina la desigualdad si las pensiones siguen siendo más bajas."
+],
+[
+"s",
+"Canarias con los peores salarios del Estado. La brecha salarial incapaz de competir con la limozna salarial."
+],
+[
+"p",
+"El ICI conserva el mismo presupuesto nominal, pierde capacidad de compra, reduce las ayudas directas y deja millones sin ejecutar."
+],
+[
+"p",
+"Mientras tanto, las llamadas al 016 sitúan a Canarias entre las comunidades con mayor demanda registrada."
+],
+[
+"p",
+"La igualdad aparece en los discursos; en las cuentas, se congela, se externaliza o se queda sin ejecutar."
+],
+[
+"s",
+"Las pensiones contributivas en Canarias por debajo de la media. Las de las mujeres aún más."
+]
+],
+[
+[
+"h",
+"Diversidad: combatir el odio, en otra ocasión."
+],
+[
+"p",
+"El programa de diversidad (232C) dispone de 701.000 euros en 2027, un 25 % menos que en 2023. Representa apenas el 0,07 % del presupuesto de la Consejería y se reparte en siete líneas de actuación. La ayuda a familias LGTBI baja de 40.000 a 20.000 euros. No es una disputa por quién recibe menos: es una política pública reducida a partidas pequeñas, mientras la Dirección General debe explicar qué ha conseguido hacer con ellas y qué respuesta concreta ofrece frente a la discriminación."
+],
+[
+"p",
+"La cuestión no es solo cuánto dinero se consigna, sino si la Dirección General tiene un plan, ejecuta las partidas y logra que la prevención de la LGTBIfobia, la atención a las familias y la protección de derechos existan fuera del papel. Una dirección puede conservar nombre, cargo y presupuesto; si no convierte esos recursos en acción pública, acaba siendo una estructura simbólica."
+],
+[
+"p",
+"Siete líneas, 701.000 euros y una ayuda familiar reducida a la mitad: ¿qué política de diversidad cabe ahí, y qué parte llega de verdad a quienes la necesitan?"
+],
+[
+"p",
+"La necesidad no es abstracta. En 2025, las Fuerzas y Cuerpos de Seguridad registraron en Canarias 21 infracciones penales por delitos de odio relacionados con la orientación sexual o la identidad de género: 0,9 por cada 100.000 habitantes, frente a 1,2 en España."
+],
+[
+"p",
+"Canarias ocupa el cuarto puesto según el indicador analizado. Los registros fueron 34 en 2023 y 26 en 2024, pero estas oscilaciones deben leerse con cuidado: son cifras pequeñas y dependen de que los hechos se denuncien y se identifiquen como delitos de odio. Una tasa más baja no significa necesariamente que haya menos agresiones."
+],
+[
+"n",
+"Cartel en la foto: Nuestros derechos no se negocian, se respetan"
+]
+],
+[
+[
+"h",
+"Diversidad: combatir el odio, en otra ocasión."
+],
+[
+"p",
+"Además, estos delitos representaron en Canarias una proporción mayor del total de delitos de odio que en el conjunto estatal: el 28 % frente al 25,5 % en 2025; en 2023, el 42,5 % frente al 24,3 %."
+],
+[
+"p",
+"El dato no mide toda la LGTBIfobia que se vive, pero sí muestra que esta violencia ocupa un peso especialmente alto dentro de los delitos de odio registrados en las islas."
+],
+[
+"p",
+"El presupuesto reserva dinero para siete líneas; la violencia está ahí, registrada. Lo que no aparece con la misma claridad es una respuesta pública capaz de prevenirla, atender a quienes la sufren y rendir cuentas de sus resultados. Una Dirección General no cumple su función por existir en el organigrama: tiene que convertir sus competencias y sus recursos en políticas que se noten fuera de él."
+],
+[
+"s",
+"Mientras la Dirección General de Diversidad financia eventos, crecen las infracciones y delitos de odio."
+],
+[
+"s",
+"El 28% del total de delitos de odio del conjunto estatal en 2026, fueron en Canarias."
+]
+],
+[
+[
+"s",
+"Quién es"
+],
+[
+"s",
+"Narvay Quintero Castañeda"
+],
+[
+"l",
+"Grupo: Agrupación Herreña Independiente (AHI)"
+],
+[
+"l",
+"Cargo: Consejero de Agricultura, Ganadería, Pesca y Soberanía Alimentaria"
+],
+[
+"l",
+"En cargos públicos: 21 años, desde 2005"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"La cesta es canaria. La comida, casi toda de fuera."
+],
+[
+"p",
+"La consejería añadió «soberanía alimentaria» a su nombre en 2024. Pero la dependencia no se corrige con un cambio de rótulo"
+],
+[
+"p",
+"En volumen, las importaciones crecieron al ritmo de la población, pero las exportaciones cayeron un 43 %. La dependencia alimentaria crece, sobre todo, porque Canarias ha perdido capacidad para vender lo que produce."
+],
+[
+"s",
+"El sector primario llega al final de la legislatura con menos poder de compra que al principio."
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"154,7 millones de euros en 2027"
+],
+[
+"d",
+"1,4 millones menos respecto a 2026"
+],
+[
+"d",
+"El más bajo desde 2015"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"Solo vendemos 12€ por cada 100€ que compramos en alimentos."
+],
+[
+"d",
+"En el 2000 vendíamos casi 31 €."
+],
+[
+"d",
+"Exportamos un 43% menos de alimentos que en 2000, aunque la población residente ha crecido un 35 %."
+],
+[
+"d",
+"El sector primario en 2027 tendrá 1,23 de cada 100€ del presupuesto."
+],
+[
+"d",
+"Es su menor peso desde 2015"
+],
+[
+"d",
+"Casi 8 de cada 10 euros de alimentos importados vienen del resto de España"
+],
+[
+"s",
+"Otros datos"
+],
+[
+"p",
+"Son 12,9 millones menos que en 2023; descontada la inflación, un recorte del 17 %. Mientras el presupuesto total creció un 29,3 %, el sector primario llega al final de la legislatura con menos poder de compra que al principio."
+]
+],
+[
+[
+"h",
+"Soberanía alimentaria: Canarias pone el nombre; otros, la comida."
+],
+[
+"p",
+"La consejería presupuestó para 2027 menos que al inicio de la legislatura, mientras Canarias sigue ocupando el último puesto autonómico en cobertura alimentaria exterior. Compramos mucho más de lo que vendemos; y, en toneladas, el retroceso se explica principalmente por lo que hemos dejado de exportar."
+],
+[
+"p",
+"En 2027, la sección 13 contará con 154,7 millones de euros. Baja 1,4 millones respecto a 2026 y 12,9 millones respecto a 2023. En términos reales, la caída desde el inicio de la legislatura llega al 17 %. Su peso en el presupuesto no financiero cae al 1,23 %, el menor de la serie analizada desde 2015."
+],
+[
+"p",
+"La contradicción no necesita mucha cocina: la consejería incorporó la soberanía alimentaria a su denominación, pero el presupuesto que sostiene al sector pierde peso justo cuando la balanza alimentaria muestra una dependencia cada vez mayor."
+],
+[
+"p",
+"El Gobierno puede cambiar el nombre del menú; los datos siguen diciendo que Canarias compra fuera la mayor parte de lo que come."
+]
+],
+[
+[
+"h",
+"Soberanía alimentaria: Canarias pone el nombre; otros, la comida."
+],
+[
+"p",
+"Hay, además, una cifra que maquilla el tamaño de la partida: los 154,7 millones previstos para 2027 son un 12,9 % menos que lo que la consejería gastó realmente en 2025. No porque la ejecución sea especialmente baja, la consejería ejecutó el 95 % del crédito definitivo, sino porque los fondos europeos agrandan durante el año el presupuesto inicial."
+],
+[
+"p",
+"En 2025, el programa de gestión de ayudas FEAGA y FEADER pasó de 17,9 a 50,1 millones. Así que el presupuesto inicial no muestra por sí solo toda la actividad financiera que termina gestionando la consejería."
+],
+[
+"h",
+"Más dinero para regar; el campo sigue esperando."
+],
+[
+"p",
+"El programa sube 10,3 millones, hasta 45,2 millones. El incremento se apoya principalmente en dos líneas: 7,1 millones más para inversiones en infraestructuras de regadío de interés regional y 8 millones para la línea agroambiental del PEPAC, financiada por FEADER, frente a los 800.000 euros del año anterior."
+],
+[
+"p",
+"Es una subida relevante, pero hay que mirar qué está detrás: una parte importante corresponde a obras ejecutadas para otros entes y otra a financiación europea."
+],
+[
+"p",
+"La pregunta para el análisis no es solo cuánto crece el programa, sino qué capacidad deja instalada en las explotaciones canarias y cuánto depende de fondos externos para sostenerla."
+],
+[
+"s",
+"Lectura política: hay dinero para determinadas infraestructuras y líneas agroambientales, mientras otros instrumentos de apoyo al sector desaparecen o se reducen. El aumento de este programa no revierte por sí solo el retroceso general de la sección."
+]
+],
+[
+[
+"h",
+"Soberanía alimentaria: Canarias pone el nombre; otros, la comida."
+],
+[
+"s",
+"El futuro pesquero se estudia en tierra"
+],
+[
+"p",
+"Pasa de 6,8 a 9 millones, principalmente por obras en los institutos de San Andrés y Arrecife. Es una inversión necesaria en formación, pero contrasta con un sector marítimo que pierde barcos, capacidad y potencia: entre 2023 y 2025 la flota canaria perdió 24 buques, un 9,3 % de su arqueo y un 6,1 % de su potencia."
+],
+[
+"p",
+"La formación puede preparar a nuevas generaciones, pero no sustituye una política que permita que exista actividad pesquera, empleo y flota donde ejercer lo aprendido. El programa crece; el sector que debería recibir a ese personal sigue encogiéndose."
+],
+[
+"p",
+"Baja de 20,3 a 11,6 millones, un recorte superior al 40 %. El principal golpe está en la compensación POSEICAN a la pesca, financiada por FEMPA, que se reduce de 16,6 a 8,3 millones."
+],
+[
+"p",
+"La caída presupuestaria llega cuando la flota canaria ya ha perdido capacidad: desde 2006 han desaparecido 420 buques, y el arqueo de la flota ha bajado un 47 %. En la legislatura, las pérdidas de barcos y arqueo también superan las del conjunto estatal."
+],
+[
+"n",
+"Narvay Quintero reflotando el sector pesquero: “O ponemos el cuerpo o esto no sale.”"
+],
+[
+"d",
+"Desde 2006, Canarias ha perdido el 37 % de sus buques: de 1.130 a 710."
+],
+[
+"s",
+"No le falte una campaña de promoción: pierde capacidad y sufre recortes"
+]
+],
+[
+[
+"h",
+"Soberanía alimentaria: Canarias pone el nombre; otros, la comida."
+],
+[
+"s",
+"Desarrollo Ganadero: Ganadería en pie; presupuesto, casi quieto"
+],
+[
+"p",
+"El programa pasa de 9,1 a 9 millones, prácticamente igual en términos nominales. Pero desde 2023 pierde un 10,5 % de capacidad de compra. En paralelo, las importaciones de piensos y residuos de la industria alimentaria casi se cuadruplicaron entre 2000 y 2024, de 44 a 171 millones de euros."
+],
+[
+"p",
+"Esto señala una contradicción: el coste de los insumos importados crece mientras el programa que debería respaldar la producción ganadera pierde recursos reales. La dependencia alimentaria también se cocina en el coste de alimentar a los animales."
+],
+[
+"s",
+"El Instituto Canario de Investigaciones Agrarias, baja de 10,2 millones en 2023 a 9,7 millones en 2027. En términos reales, cae un 14 %."
+],
+[
+"s",
+"Si el objetivo político es producir más alimentos aquí y depender menos de fuera ¿con qué conocimiento se supone que vamos a cambiar el modelo productivo?"
+]
+],
+[
+[
+"h",
+"La dependencia alimentaria: el indicador que desmonta el nombre."
+],
+[
+"p",
+"En 2024, Canarias compró alimentos por 4.880 millones de euros y vendió por 585 millones. Por cada 100 euros de alimentos importados, exportó apenas 12 euros. En 2000 exportaba el equivalente a 30,8 euros por cada 100 importados."
+],
+[
+"p",
+"La serie en toneladas ayuda a entender el mecanismo: entre 2000 y 2024, las importaciones crecieron un 32 %, muy parecido al crecimiento de la población residente (35 %). La cantidad importada por habitante se mantuvo cerca de 1,1 toneladas al año. Las exportaciones, en cambio, cayeron un 43 %. La dependencia se agrava, sobre todo, porque Canarias vende menos de lo que vendía, no porque cada residente haya empezado a consumir una montaña adicional de alimentos importados."
+],
+[
+"p",
+"El resto de España aportó el 78,7 % del valor de los alimentos importados en 2024. Cinco grupos; carne, lácteos y huevos, bebidas, preparados de cereales y pastelería, y preparados de carne y pescado, concentran el 59 % del déficit alimentario. Entre el 63 % y el 90 % de las importaciones de esos grupos procede del resto de España."
+],
+[
+"s",
+"Canarias ocupa el último puesto: exportó alimentos por 174 millones e importó por 1.040 millones"
+]
+],
+[
+[
+"h",
+"Empleo: Un sector cada vez más pequeño y con menos mujeres."
+],
+[
+"p",
+"En 2025 había 22.221 personas afiliadas a los regímenes agrario y del mar, el 2,36 % del empleo afiliado en Canarias, frente al 4,06 % estatal. El peso relativo del sector ha bajado desde el 2,78 % en 2021, aunque la afiliación total creció. El empleo primario queda así cada vez más pequeño dentro de una economía canaria que se expande por otros sectores."
+],
+[
+"p",
+"La evolución tampoco es igual para todas las actividades: entre 2021 y 2025 el Régimen del Mar ganó un 11,9 % de afiliación, mientras el sistema agrario apenas varió y el régimen de autónomos agrarios perdió un 8 %. En la legislatura, el total de afiliación de estos regímenes descendió un 1,8 %."
+],
+[
+"p",
+"Y el sector tiene una brecha de género clara: las mujeres son el 26 % de la afiliación agraria y marítima en Canarias, frente al 36,4 % en España. En el empleo agrario canario, ellas representan el 30 % de las personas afiliadas al Sistema Especial Agrario; en el Régimen del Mar, el 18,3 %. No hay soberanía alimentaria si se invisibiliza quién trabaja, quién queda fuera de los empleos reconocidos y quién sostiene tareas productivas y de cuidado sin el mismo acceso al empleo formal."
+],
+[
+"s",
+"Las mujeres representan el 26% de los trabajos agrarios y marítimos de Canarias"
+]
+],
+[
+[
+"h",
+"Soberanía alimentaria: mucho nombre para tan poca cosecha."
+],
+[
+"p",
+"La consejería gasta lo que presupuesta y, con los fondos europeos, termina gastando más que el crédito inicial. Eso hace que la crítica aquí no sea la inejecución generalizada que aparece en otras áreas. El problema es otro: el presupuesto inicial pierde peso, varias líneas de apoyo se recortan o desaparecen, y los indicadores de dependencia productiva, retroceso exportador y reducción de la flota siguen ahí."
+],
+[
+"p",
+"Por eso la contradicción política no está en afirmar que «no se gasta», sino en preguntar qué modelo se financia con lo que sí se gasta. Si la soberanía alimentaria es una prioridad, debería poder leerse en una mayor capacidad productiva, menos dependencia, más investigación aplicada y un sector con futuro laboral. En los datos disponibles, el nombre de la consejería promete soberanía; la balanza comercial, el empleo y la flota describen dependencia y retroceso."
+],
+[
+"s",
+"Menos capacidad productiva, menos investigación, menos futuro laboral, más dependencia."
+],
+[
+"s",
+"Porque menos es más."
+],
+[
+"n",
+"Cartel en la foto: Ganadería"
+]
+],
+[
+[
+"s",
+"Quién es Jessica de León Verdugo"
+],
+[
+"l",
+"Grupo: Partido Popular (PP)"
+],
+[
+"l",
+"Cargo: Consejera de Turismo y Empleo"
+],
+[
+"l",
+"En cargos públicos: 14 años, desde 2012"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"Turismo y empleo activa el modo infrasalario"
+],
+[
+"s",
+"Turismo y empleo dispone de 205,4 millones en 2027"
+],
+[
+"p",
+"Canarias recibió en 2025 a 18,4 millones de turistas, el 16,5% del turismo en todo estado con el 1,5% de la superficie. En el mismo año Canarias reflejaba el segundo salario medio más bajo de todo el Estado según datos del INE."
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"205,4 millones de euros en 2027"
+],
+[
+"d",
+"57,1 millones menos respecto a 2026"
+],
+[
+"n",
+"El más bajo desde 2024"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"+21,6 % de turistas y +2,4 % de empleo turístico entre 2019 y 2025"
+],
+[
+"n",
+"8,4 millones de turistas en 2025, récord histórico"
+],
+[
+"d",
+"2.173,80 € de salario medio bruto"
+],
+[
+"n",
+"el segundo más bajo del Estado"
+],
+[
+"d",
+"128,2 horas efectivas de trabajo al mes en el sector servicios, la tercera cifra más alta En España"
+],
+[
+"n",
+"Es su menor peso desde 2015"
+],
+[
+"d",
+"2.108 turistas internacionales por km² once veces la media española"
+]
+],
+[
+[
+"h",
+"El 98,3% del presupuesto del Servicio Canario de Empleo termina en empresas privadas"
+],
+[
+"p",
+"La política de empleo de la consejería es en la práctica una transferencia al Servicio Canario de Empleo al que le traspasa los 90,3 millones del programa de Fomento del Empleo. En total, el Servicio Canario de Empleo gestionará para 2027 351,5 millones debido a la aportación de los fondos del Estado y el Fondo Social Europeo Plus."
+],
+[
+"p",
+"Según el estado de gastos en el tomo 2 sobre entes y organismos autónomos de Canarias el 98,3% del capítulo de transferencias corrientes se dirige al concepto 470 de empresas privadas. Cuando se dedica la mayor parte del presupuesto formativo a entidades privadas estamos ante un gobierno que forma para el mercado, lo que no es pernicioso por sí mismo si los indicadores de temporalidad, desempleo y salarios son acordes a la apuesta política del gobierno."
+],
+[
+"s",
+"Canarias a la cabeza del desempleo de larga duración y a la cola en salarios"
+],
+[
+"p",
+"Canarias es la comunidad autónoma con mayores tasas de desempleo de larga duración con un 44,1% y la tercera con mas horas efectivas trabajadas en el sector servicio con 128,2 horas por mes según datos del INE. Por otro lado, con un 17,3% de contratos temporales se encuentra por encima de la media de todo el Estado."
+],
+[
+"p",
+"La traducción a la vida de una persona es que durante los primeros años en el mercado laboral la exigencia se encuentra por encima de las capacidades humanas y en un medio-largo plazo el desempleo se convierte en una medida de cuidados paliativos y cuando las condiciones materiales fuerzan el regreso ya no cumples con los requesitos del mercado que espera extraer todo rastro de fuerza vital a cambio de rendimientos de capital."
+]
+],
+[
+[
+"h",
+"Los cuidados son el empleo que crece en Canarias"
+],
+[
+"p",
+"En septiembre de 2026 había en Canarias 19.301 afiliaciones a la Seguridad Social en las seis actividades que el IMSERSO asocia a la dependencia y la discapacidad, entre residencias y servicios sin alojamiento. Son 1.781 más que un año antes, un 10,2 %, casi el doble que en el conjunto de España (5,3 %). El crecimiento se concentra en los servicios sin alojamiento, como la ayuda a domicilio o los centros de día, que aumentan un 14,0 %, frente al 7,0 % estatal, y ya suponen el 64,4 % del total."
+],
+[
+"p",
+"Frente a un turismo cuyo empleo creció un 2,4 % en seis años mientras los visitantes aumentaban un 21,6 %, los cuidados ofrecen un empleo de proximidad, que no se puede deslocalizar y que responde a una necesidad que va a seguir creciendo con el envejecimiento de la población."
+],
+[
+"s",
+"El sector de los cuidados emplea el doble que en el resto del Estado"
+],
+[
+"p",
+"El mismo diagnóstico estima que, si cada persona con dependencia no reconocida recibiera al menos la cuantía media de un grado II en Prestaciones Económicas Vinculadas al Servicio, el sistema público estaría invirtiendo unos 287 millones de euros más al año. Ese “ahorro” es en realidad un coste que pagan los entornos de cuidados, y sobre todo las mujeres, con su tiempo, su empleo y su salud sin ningún tipo de reconocimiento social ni económico. Una política de empleo responsable reconoce los límites de un modelo turístico que se acerca a los 20 millones de visitantes y revierte las ganancias que genera sobre el territorio además aplica medidas coherentes que den cuenta de sus límites. Así lo han hecho en Venecia con tasas de acceso, en Marsella con un cupo diario o en Ámsterdam con un modelo de mayor presión fiscal sobre el turismo. También, una medida indirecta es plantear un modelo económico de cuidados como alternativa laboral y productiva del monocultivo turístico"
+]
+],
+[
+[
+"p",
+"Según el Diagnóstico de Cuidados de Larga Duración (Acufade y ODESOCAN, 2025), el 15,85 % de la población residente en Canarias realiza cuidados de larga duración: unas 354.842 personas, de las que más de 210.000 cuidan cada día. Si esas horas se pagaran al salario mínimo (9,26 euros la hora), con un cálculo deliberadamente conservador de cuatro horas por día de cuidado, su valor sería de 3.176 millones de euros al año."
+],
+[
+"d",
+"3.176 Mill€"
+],
+[
+"p",
+"Según el Diagnóstico de Cuidados de Larga Duración (Acufade y ODESOCAN, 2025), el 15,85 % de la población residente en Canarias realiza cuidados de larga duración: unas 354.842 personas, de las que más de 210.000 cuidan cada día. Si esas horas se pagaran al salario mínimo (9,26 euros la hora), con un cálculo deliberadamente conservador de cuatro horas por día de cuidado, su valor sería de 3.176 millones de euros al año."
+],
+[
+"h",
+"Los cuidados no remunerados suponen el 5,4% del PIB de Canarias"
+],
+[
+"p",
+"El mismo modelo económico que no contabiliza el valor de los cuidados, estimado en 3.176 millones de euros anuales, en torno al 5,4 % del PIB canario, oculta también quién sostiene una parte de ese trabajo. En Canarias hay 4.506 trabajadoras extranjeras afiliadas al empleo doméstico menos de las que le corresponderían por tamaño poblacional, y ODESOCAN estima que entre 718 y 4.506 mujeres migrantes trabajan en el sector sin contrato y sin protección legal."
+],
+[
+"p",
+"Si los cuidados no son un sector económico a tener en cuenta el sistema tampoco ve a quienes los prestan en condiciones de irregularidad, de modo que el bienestar de muchos hogares se sostiene sobre trabajadoras que no figuran en ningún registro ni tienen garantizados sus derechos, produciendo así una triple invisibilización por ser mujer, cuidadora y migrante."
+]
+],
+[
+[
+"h",
+"El turismo aumenta"
+],
+[
+"s",
+"¿Dónde está el dinero? Que yo lo vea"
+],
+[
+"p",
+"Canarias recibió en 2025 un total de 18.386.274 un 21,6% más que en 2019 según datos de FRONTUR y el peso respecto al PIB es del 37,7% según IMPACTUR con el 26,2% de las personas ocupadas en el sector, aunque su peso en el sector pasó al 26,2%."
+],
+[
+"p",
+"Llegan más visitantes, el turismo factura más dinero que nunca y en términos relativos su mercado laboral es más pequeño, además se trata de la región con el segundo salario más bajo de todo el país, la pregunta es inevitable ¿Dónde está el dinero?"
+],
+[
+"p",
+"Es una pregunta que le conviene responder a una consejería que en su programa de Planificación Turística y Sistema de Información dejó sin ejecutar 128 millones entre 2024 y 2025, aunque en su programa de Dirección Política y Gobierno la ejecución en 2024 fue del 96,6% en y en 2025 del 101,1%, de nuevo por encima del crédito inicial y del crédito modificado."
+],
+[
+"s",
+"Más visitas"
+],
+[
+"s",
+"Más ingresos"
+],
+[
+"s",
+"Menos gente"
+],
+[
+"s",
+"Mismo salario"
+],
+[
+"s",
+"¿A quién le están saliendo la cuentas?"
+],
+[
+"p",
+"Promotur, la empresa pública que patrocina Canarias como destino turístico, recibe 41,7 millones, un 65 % más que en 2023 y dentro de ella aparece una nueva línea de 6,65 millones para “Patrocinios deportivos profesionales y otras actuaciones” y en el 2026 en concepto de patrocinio deportivo se subvencionó a la Unión Deportiva Las Palmas con 2,3 millones. Hay partidas que convienen ejecutar."
+]
+],
+[
+[
+"h",
+"Canarias recibió 2.108 turistas por kilómetro cuadrado, once veces más que la media estatal"
+],
+[
+"p",
+"En 2025 Canarias recibió 2.108 turistas internacionales por km cuadrado, casi once veces la media en el resto del Estado y sin contar los 2,1 millones procedentes de otras comunidades autónomas. Cabe destacar que Canarias y Baleares son el 2,5% de la superficie de España y en cambio reciben al 32,4% de todos los turistas internacionales que llegaron al país."
+],
+[
+"p",
+"La encuesta de alojamiento turístico del ISTAC indica que en Canarias hay 1.293 establecimientos abiertos y 367.500 plazas en Canarias y se han reducido en un 7% desde 2019. Recibiendo un 21,6% más de turistas que en 2019 parece contraintuitivo pero se debe tener en cuenta la proliferación de viviendas vacacionales y el cambio de las pautas de consumo en el sector disminuyendo los periodos vacacionales."
+],
+[
+"p",
+"El pasado mes de octubre la consejera de turismo y empleo durante la VI convención Turespaña celebrada en Zaragoza defendía un modelo de crecimiento sin masificar y que genere más valor. Que genera más valor dados los datos que se han citado queda claro, el PIB generado en el sector turístico ha crecido sin embargo el estancamiento o caída de la masificación aún no se ha producido. Esto se entiende si acudimos a otras declaraciones que realizó en agosto de 2025 en el programa Buenos días Canarias de Radiotelevisión Canaria donde aseguró:"
+],
+[
+"s",
+"“No se trata de cuestionar si el turismo es rentable. Lo es. Se trata de cómo distribuye y cómo impacta en el bienestar de la población”."
+],
+[
+"n",
+"Jéssica de León Verdugo, Consejera de Turismo y Empleo del Gobierno de Canarias"
+],
+[
+"s",
+"Sin embargo, la pregunta continúa pendiente"
+],
+[
+"s",
+"¿Dónde está el dinero?"
+]
+],
+[
+[
+"p",
+"Cuando existe un desacople entre el salario que se obtiene por ceder tiempo de vida debe compensar los años que pasan y los esfuerzos que se entregan. Pero en Canarias desde el año 2013 el precio de la vivienda en alquiler ha crecido un 137% según datos de idealista, mientras que el salario mediano lo ha hecho un 36,9%."
+],
+[
+"p",
+"El precio de la vivienda tiene relación con el contexto institucional, económico y también de la disposición de suelo. En Canarias, el desarrollo turístico en la expansión de alojamiento hoteleros y extrahoteleros y la vivienda vacacional han limitado la oferta disponible y el mercado existente se ha desacoplado de las características socioeconómicas de las personas que residentes."
+],
+[
+"p",
+"Hemos seleccionado la variable precio del alquiler por metro cuadrado y el número de turistas extranjeros para la realizacion de una regresión lineal y encontramos que por cada millón de personas viajeras adicionales el precio por metro cuadrado aumenta en 0,61€ el metros cuadrado lo que suponen 49 al mes en un piso de 80 metros cuadrados."
+],
+[
+"s",
+"Cada millón de personas viajeras más se asocia con 49 euros más al mes en el alquiler de un piso de 80 m². En Canarias, ese alquiler se lleva ya más de la mitad del salario medio."
+]
+],
+[
+[
+"s",
+"Quién es Migdalia Machín Tavío"
+],
+[
+"l",
+"Grupo: Coalición Canaria (CC)"
+],
+[
+"l",
+"Cargo: Consejera de Universidades, Ciencia e Innovación y Cultura"
+],
+[
+"l",
+"En cargos públicos: 15 años, desde 2011"
+],
+[
+"l",
+"Etiqueta pública: 73.861,44 € anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"El milagro científico de exportar conocimiento sin invertir"
+],
+[
+"p",
+"El proyecto de 2027 asigna 438 millones a Universidades, Ciencia e Innovación y Cultura, un aumento de 13,6 millones que en términos reales es un aumento muy justo del 0,1%, aunque durante la legislatura pierde un 2,5% si tenemos en cuenta la inflación. Con una de las menores tasas de personas investigadoras Canarias es de las comunidades con más publicaciones científicas. ¿Cuál es el milagro?"
+]
+],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"438 millones para 2027"
+],
+[
+"d",
+"13,6 millones más respecto a 2026"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"s",
+"La consejería pierde protagonismo dentro del presupuesto"
+],
+[
+"p",
+"Pasa del 3,8% al 3,49% desde el inicio de la legislatura"
+],
+[
+"s",
+"Recortes en el programa de becas"
+],
+[
+"p",
+"Llevan congeladas en 11,06 millones desde 2024 y durante 2024 y 2025 se dejarón sin ejecutar 5,9 millones."
+],
+[
+"s",
+"Canarias: un modelo de exportación científica"
+],
+[
+"p",
+"Canarias es penúltima en tasa de investigadoras cada 10.000 personas, pero la segunda en producción científica por persona"
+],
+[
+"s",
+"Lo primero es la cultura"
+],
+[
+"p",
+"Al final de la legislatura la cultura está un 5,2 % por debajo de 2023 en euros corrientes y un 14,7 % en términos reales."
+],
+[
+"s",
+"Canarias es la antepenúltima comunidad autónoma en inversión de i + D, dedicando el 0,5% de su PIB."
+]
+],
+[
+[
+"p",
+"La financiación de las universidades públicas es, con diferencia, la mayor partida de la consejería. Absorbe el 60,8% de la sección y en 2027 crece 19,7 millones hasta llegar a los 301,6 millones."
+],
+[
+"p",
+"El aumento de 2027 se reparte entre tres partidas:"
+],
+[
+"l",
+"Los gastos de funcionamiento de la Universidad de La Laguna, con 128,2 millones (+6,1 %)."
+],
+[
+"l",
+"Los gastos de funcionamiento de la Universidad de Las Palmas de Gran Canaria, con 113,7 millones (+6,5 %)."
+],
+[
+"l",
+"Una partida nueva de 11,5 millones destinada al incremento retributivo del personal universitario."
+],
+[
+"p",
+"Esto implica que estamos ante un presupuesto corriente y continuista con el funcionamiento previo. Asimismo, se trata de la consejería que mejor ejecuta con un 99,1% en 2024 y el 99,8% en 2025."
+],
+[
+"p",
+"Los créditos pasan de 257,7 millones de euros en 2023 a 301,6 millones en 2027, mientras los precios suben un 11,2 % en el mismo periodo. Los tres primeros presupuestos de la legislatura apenas cubrieron la inflación: en términos reales la dotación no cambió en 2024 ni en 2026 y creció un 1,4 % en 2025. El aumento real llega con el Proyecto de 2027, un 3,8 %. El presupuesto total de la Comunidad Autónoma creció bastante más, un 29,3 % nominal y un 16,2 % real. Por eso el peso de la financiación universitaria baja del 2,66 % al 2,40 % del presupuesto no financiero."
+]
+],
+[
+[
+"p",
+"Sin embargo, existe una diferencia entre la financiación de la universidades y garantizar el acceso en las mismas. El programa de apoyo a los estudio universitarios. El programa de Apoyo a los Estudios Universitarios tiene una dotación que baja de 13,7 millones en 2024 a 12,5 millones en 2027, una pérdida real del 15,7 %. Dentro del programa, la partida de becas propiamente dicha se mantiene en 11,06 millones desde 2024, sin actualizarse con los precios. Cada año esa cifra permite financiar un poco menos."
+],
+[
+"p",
+"El programa gastó el 72,4 % de su crédito en 2024 y el 82,6 % en 2025, de modo que en esos dos ejercicios quedaron sin gastar 5,9 millones destinados a ayudas al estudio. Según los datos publicados por el Gobierno de Canarias, en el curso 2024-2025 se concedieron 7.524 becas universitarias por un importe global de unos 7,3 millones de euros, lo que supone una media cercana a los 974 euros por beca. Tomando esa media como referencia, los 5,9 millones sin gastar equivalen a más de 6.050 becas anuales."
+],
+[
+"p",
+"Mediante un régimen de compatibilidad entre becas habilitado por previsiones de presupuesto sin ejecutar en la consejería esos recursos hubieran llegado al alumnado."
+],
+[
+"s",
+"El presupuesto no ejecutado en becas equivale a 6.050 becas anuales"
+]
+],
+[
+[
+"p",
+"El programa de Apoyo al Despliegue de la Sociedad de la Información (467C) gestionaba los proyectos de transformación digital financiados con fondos europeos del Mecanismo de Recuperación. Durante los dos primeros ejercicios de la legislatura, el programa dejó sin ejecutar 43,1 millones de euros en 2024 y otros 21,7 millones en 2025, según la Cuenta General de la Comunidad Autónoma. En total son 64,8 millones de euros en apenas dos años."
+],
+[
+"s",
+"Si el presupuesto procedente de los MRR se hubiera ejecutado en becas hubiera cubierto toda la carrera universitaria de 18.1000 estudiantes"
+],
+[
+"p",
+"Estos recursos estaban vinculados a proyectos concretos y a las condiciones de los fondos europeos, por lo que no podían destinarse libremente a otros fines, como las becas. Aun así, la cifra permite dimensionar lo que se pierde cuando el dinero disponible no llega a gastarse. Con la cuantía media de una beca universitaria, los 64,8 millones equivaldrían a financiar los cuatro años de grado de unas 16.600 personas. Si se añaden los 5,9 millones no ejecutados en el programa de becas, el crédito sin gastar asciende a 70,7 millones, el equivalente a becar íntegramente durante toda la carrera a más de 18.100 estudiantes."
+]
+],
+[
+[
+"h",
+"La investigación en Canarias: un modelo científico para la exportación sin revertir en el territorio"
+],
+[
+"p",
+"En 2025 las instituciones canarias firmaron 3.609 documentos científicos, el 3,05 % del total español, un 47 % más que en 2016 (FECYT, 2026). Publicaron 119 documentos por cada 100 personas investigadoras, casi el doble que la media española (62) y la segunda cifra más alta del Estado."
+],
+[
+"p",
+"En 2025 había en Canarias 13,3 personas investigadoras a jornada completa por cada 10.000 habitantes, frente a 38,8 en España, lo que sitúa al archipiélago en el puesto 16 de 17 (INE, 2026a). En cifras absolutas, el número de personas investigadoras ha bajado ligeramente desde 2008, de 3.247 a 3.023, mientras en España aumentaba un 46 %. La distancia por habitante, que en 2008 era de 1,8 veces, se acerca hoy al triple. Por eso, en proporción a la población, la producción científica canaria sigue siendo baja: 15,9 documentos por cada 10.000 habitantes, frente a 23,9 en el resto del Estado."
+],
+[
+"p",
+"Este perfil está muy ligado a la especialización de la ciencia canaria. Física y Astronomía aparece en el 27 % de los documentos firmados en las islas, frente al 11 % en España, y Ciencias Planetarias y del Espacio en el 25 %, frente al 6 %. La astrofísica trabaja con frecuencia en grandes consorcios internacionales con muchos firmantes, lo que podría explicar parte de la alta producción por persona investigadora. Es una hipótesis, porque la proporción de colaboración internacional en Canarias (54,2 %) es solo algo superior a la española (53,3 %)."
+]
+],
+[
+[
+"p",
+"Para medir la inversión pública en investigación se utiliza el gasto interno en I+D que ejecutan en cada comunidad las administraciones públicas y las universidades, según la Estadística sobre actividades de I+D del INE. La medida incluye todo el gasto público en investigación realizado en el territorio, lo financie el Estado, la Comunidad Autónoma, los cabildos o los fondos europeos. En 2025 ese gasto equivale en Canarias al 0,34 % del PIB, frente al 0,63 % del conjunto de España, lo que sitúa al archipiélago en el puesto 15 de 17. En 2008 representaba el 0,51 %, muy cerca de la media estatal (0,59 %), y Canarias ocupaba el décimo puesto."
+],
+[
+"s",
+"Canarias es la tercera comunidad autónoma con menor financiación en I + D"
+],
+[
+"p",
+"Esa pérdida de posición no responde a recortes visibles, sino a un gasto que se ha quedado estancado. Las administraciones y universidades ejecutaron en Canarias 208,2 millones en 2008 y 211,9 millones en 2025, un aumento nominal del 1,8 % en diecisiete años."
+],
+[
+"p",
+"El esfuerzo que depende directamente del presupuesto autonómico confirma esa distancia. Según el Ministerio de Hacienda, en 2026 la política de gasto de I+D+i suma en Canarias 78,1 millones, el 0,59 % del presupuesto autonómico frente al 1,26 % del conjunto de comunidades, y 34,3 euros por habitante frente a 73,7."
+]
+],
+[
+[
+"p",
+"Los cinco programas de cultura de la Consejería de Universidades, Ciencia e Innovación y Cultura sumaban 51,1 millones de euros en 2023. Con la reorganización de 2024 cayeron a 39,9 millones, y desde entonces se han recuperado hasta 46,6 millones en 2026 y 48,5 millones en el Proyecto de 2027. Aun así, al final de la legislatura la cultura sigue un 5,2 % por debajo de 2023 en euros corrientes y un 14,7 % en términos reales."
+],
+[
+"p",
+"Su peso en el presupuesto autonómico baja del 0,53 % al 0,39 %, mientras el presupuesto total crece un 29,3 %. La pérdida se concentra en el gasto de capital, es decir, en las inversiones y transferencias para patrimonio, equipamientos y apoyo al sector, que cae un 24,9 % en términos reales. El gasto corriente, en cambio, crece un 9,7 % real. Esto indica que la consejería mantiene su funcionamiento, pero ha perdido capacidad de inversión cultural y no la ha recuperado en el último presupuesto de la legislatura."
+],
+[
+"p",
+"En 2024 Canarias contaba con 143 bibliotecas, 0,64 por cada 10.000 habitantes frente a 1,14 en España, en el puesto 16 de 17. Las bibliotecas públicas suponían 0,39 por cada 10.000 habitantes, frente a 0,73 en el conjunto del Estado."
+],
+[
+"h",
+"143 bibliotecas para una población de 2,2 millones de personas"
+],
+[
+"p",
+"En 2024 Canarias contaba con 143 bibliotecas, 0,64 por cada 10.000 habitantes frente a 1,14 en España, en el puesto 16 de 17. Las bibliotecas públicas suponían 0,39 por cada 10.000 habitantes, frente a 0,73 en el conjunto del Estado."
+]
+],
+[
+[
+"s",
+"Quién es"
+],
+[
+"h",
+"Fernando Clavijo Batlle"
+],
+[
+"l",
+"Grupo: Coalición Canaria (CC)"
+],
+[
+"l",
+"Cargo: Presidente de Canarias"
+],
+[
+"l",
+"En cargos públicos: 23 años, desde 2003"
+],
+[
+"l",
+"Etiqueta pública: 79.925,76€ anuales (dato oficial 2026)*"
+],
+[
+"n",
+"*Sin Seguridad Social ni antigüedad. Fuente: Portal de Transparencia del Gobierno de Canarias."
+],
+[
+"h",
+"Presidir Canarias, controlar el relato."
+],
+[
+"p",
+"El presupuesto de Presidencia no es solo una caja de 226,9 millones. Contiene una maquinaria política y comunicativa que depende de su órbita, mientras crecen los recursos para asistirle y coordinar las prioridades del presidente."
+],
+[
+"s",
+"7 de cada 10 euros van a informática y telecomunicaciones del Gobierno y a Radiotelevisión Canaria."
+],
+[
+"p",
+"No basta con preguntar cuánto cuesta Presidencia. Hay que preguntar qué capacidad compra ese presupuesto, qué prioridades impulsa y quién decide cómo se cuentan."
+]
+],
+[],
+[
+[
+"s",
+"¿Cuánto hay?"
+],
+[
+"d",
+"La sección de Presidencia suma 226,9 millones"
+],
+[
+"d",
+"Un 620% más respecto a 2023"
+],
+[
+"n",
+"195,5 millones más en casi 4 años"
+],
+[
+"s",
+"¿Cumple?"
+],
+[
+"d",
+"19,4 Millones para la asistencia técnica y política al presidente."
+],
+[
+"n",
+"Un 22,4 % más que en 2026."
+],
+[
+"d",
+"3,73 Millones para 45 subvenciones directas previstas en ese programa."
+],
+[
+"p",
+"Para entender el poder presidencial hay que mirar más de cerca: el programa de asistencia política al presidente alcanza 19,4 millones, y su propia memoria le encarga coordinar la acción del Gobierno, seguir sus prioridades e impulsar proyectos estratégicos. Además, la Viceconsejería de Comunicación, dependiente directamente de Presidencia, puede supervisar y autorizar campañas y contratos publicitarios."
+]
+],
+[
+[
+"h",
+"Una trampa muy presidencial."
+],
+[
+"s",
+"Un poco por aquí, otro por allá."
+],
+[
+"p",
+"De cara a este informe, hemos tenido la suspicacia de analizar algo más que las cuentas... Hemos analizado las ejecuciones presupuestarias de los anteriores ejercicios de esta legislatura. Y es que los presupuestos son la carta de presentación y los informes de ejecución presupuestaria representan el informe de desempeño. Lo que le mostramos aquí se produce en cada ejercicio sobre el área de Presidencia, sin excepciones:"
+],
+[
+"d",
+"Incremento presupuestado Presidencia 2024: + 5,4 M"
+],
+[
+"d",
+"Incremento presupuestado Presidencia 2025: +22,3 M€"
+],
+[
+"d",
+"Incemento presupuestado de 2027 se añaden a Presidencia: +3,7 M€"
+],
+[
+"d",
+"Aprobado el presupuesto de 2024 se añaden a Presidencia: + 13,1 M"
+],
+[
+"d",
+"Aprobado el presupuesto de 2025 se añaden a Presidencia: +12,3 M€"
+],
+[
+"d",
+"Aprobado el presupuesto de 2027 se añaden a Presidencia: CONTINUARÁ"
+]
+],
+[
+[
+"h",
+"Una trampa muy presidencial."
+],
+[
+"s",
+"Un poco por aquí, otro por allá."
+],
+[
+"p",
+"El programa que da apoyo técnico, político y organizativo a la Presidencia multiplica por 3,6 su presupuesto inicial entre 2023 y 2027. Y las cuentas de los dos últimos ejercicios cerrados muestran la “trampa presidencial”: presupuestar menos de lo que realmente gastará."
+],
+[
+"p",
+"Entre sus tareas figuran coordinar la acción del Gobierno, seguir las prioridades de la Presidencia, impulsar proyectos estratégicos, coordinar a las consejerías y apoyar la toma de decisiones. En otras palabras: financia parte del trabajo con el que el presidente ordena, orienta y hace avanzar su agenda política dentro del Gobierno."
+],
+[
+"s",
+"¿Qué se paga aquí?"
+],
+[
+"p",
+"No es una partida genérica de “apoyo administrativo”. La memoria presupuestaria dice que financia el respaldo técnico, político y organizativo a la Presidencia, mediante tres centros directivos: la Viceconsejería de la Presidencia, el Gabinete del Presidente y la Dirección General de Coordinación Orgánica y Proyectos Estratégicos."
+],
+[
+"s",
+"Al menos, en la teoría."
+]
+],
+[
+[
+"h",
+"Una trampa muy presidencial."
+],
+[
+"s",
+"Un poco por aquí, otro por allá."
+],
+[
+"p",
+"En 2024 el programa empezó con 6,3 millones. Durante el ejercicio se incorporaron 13,1 millones más y se reconocieron 18,4 millones de gasto. En 2025 partió de 11,7 millones; las modificaciones sumaron otros 12,3 millones y el gasto reconocido alcanzó 22,3 millones. En ambos años, el gasto final superó ampliamente la cifra con la que se había presentado el programa al inicio."
+],
+[
+"p",
+"Para 2027 el Gobierno propone 19,4 millones. Es una cantidad mucho mayor que la presupuestada al comienzo de la legislatura, pero menor que el gasto reconocido en 2025. El presupuesto inicial, por tanto, no basta para saber cuál será el coste final: habrá que seguir qué créditos se añaden durante el año, cuándo se añaden y qué actuaciones permiten financiar."
+],
+[
+"s",
+"El Gobierno llama “asistencia” al músculo político de la Presidencia. La ciudadanía tiene derecho a saber cómo se usa, cuánto termina costando y qué resultados concretos produce."
+]
+],
+[
+[
+"h",
+"Los imprescindibles en la mochila de Clavijo"
+]
+],
+[
+[
+"h",
+"Asunto presidencial: Controlar la verdad."
+],
+[
+"s",
+"Canarias no se gobierna sola."
+],
+[
+"p",
+"La comunicación institucional no está dispersa entre consejerías sin dirección común. La Viceconsejería de Comunicación depende directamente de Presidencia y tiene competencias para dirigir y coordinar la comunicación del Gobierno, relacionarse con los medios, coordinar campañas y supervisar o autorizar previamente publicidad, contratos e inserciones de los departamentos y organismos públicos. El presidente no solo tiene un gabinete: su Presidencia ocupa el centro de mando de la comunicación institucional."
+],
+[
+"p",
+"En 2027, el presupuesto reserva 1,71 millones de euros para campañas de información a la ciudadanía y otros 325.000 euros para divulgar acciones del Gobierno desde el programa de asistencia al presidente."
+],
+[
+"p",
+"Además, el conjunto del Gobierno prevé 4,64 millones en el subconcepto de publicidad y propaganda. Son partidas de distinta clasificación: no las sumamos como si fueran una única bolsa. Lo que sí muestran, juntas, es que el presupuesto sostiene una capacidad amplia y centralizada para decidir qué mensajes se difunden y dónde aparecen."
+],
+[
+"d",
+"Campañas de “información”: 1,71 Millones de euros"
+],
+[
+"d",
+"Publicidad y propaganda: 4,64 Millones de euros"
+],
+[
+"d",
+"Divulgar “acciones”: 325 Mil euros"
+]
+],
+[
+[
+"h",
+"Asunto presidencial: Controlar la verdad."
+],
+[
+"s",
+"Canarias no se gobierna sola."
+],
+[
+"p",
+"La pregunta se vuelve más grave al mirar los contratos. Una investigación de La Raíz, basada en los informes trimestrales de Presidencia, contabilizó 1.145 contratos menores de comunicación entre enero de 2024 y junio de 2026, por 7,85 millones de euros."
+],
+[
+"p",
+"En la Plataforma de Contratación del Sector Público localizó 268, por 2,13 millones. Quedan 877 contratos y 5,72 millones que esa investigación no encontró allí. No es una diferencia menor: es dinero público destinado a comunicación cuya trayectoria, desde los datos consultados, no resulta plenamente reconstruible para la ciudadanía."
+],
+[
+"p",
+"En 2025, cuatro grandes diarios canarios sumaron 64 contratos menores con órganos de comunicación de Presidencia por 416.567 euros. La investigación indica que los contratos localizados constaban con una sola oferta y que 49 de los 368 contratos revisados desde julio de 2023 estaban entre 14.500 y 14.999 euros, justo por debajo del umbral de 15.000 euros para contratos menores. Dibuja un patrón que exige revisar los expedientes, las ofertas y los criterios de adjudicación."
+],
+[
+"d",
+"1.145 Contratos menores de comunicación por valor de 7,85 Millones de euros"
+]
+],
+[
+[
+"h",
+"Asunto presidencial: Controlar la verdad."
+],
+[
+"s",
+"Canarias no se gobierna sola."
+],
+[
+"p",
+"La misma investigación clasificó 265 titulares sobre Fernando Clavijo publicados en seis medios. En la muestra, no tuvo titulares clasificados como desfavorables; registró un 6 %; un 12 %; un 22 %; y 58 %. Este último fue también el único de esos seis medios en el que la investigación no localizó contratos de los órganos de comunicación de Presidencia."
+],
+[
+"p",
+"Pero, cuando el Gobierno concentra la comunicación y reparte contratos mientras no se puede reconstruir todo el gasto, el contraste exige una auditoría pública del reparto."
+],
+[
+"s",
+"Un poder público difícil de fiscalizar, es poder, pero no es público."
+],
+[
+"p",
+"El problema político no se reduce a demostrar que alguien compró un titular. Es que Presidencia dispone de poder para coordinar campañas y relaciones con los medios, y la ciudadanía no puede seguir con claridad una parte sustancial del dinero asociado a esa actividad. Si el Gobierno paga por informar, que publique el contrato, el medio destinatario, el plan de difusión, el criterio de reparto y el resultado. Si no lo publica de forma completa, la publicidad institucional acaba funcionando como un poder público difícil de fiscalizar."
+]
+],
+[
+[
+"h",
+"Congelar el sueldo, mantener la escritura."
+],
+[
+"p",
+"El proyecto de ley mantiene las retribuciones de quienes componen el Gobierno y de los altos cargos en el nivel de 2026. Mientras tanto, crece el dinero previsto para sostener la dirección política del Gobierno y aparece una bolsa de diez millones para retribuciones cuya distribución todavía no se concreta."
+],
+[
+"d",
+"71,6 Millones de euros en programas de dirección política del Gobierno en 2027"
+],
+[
+"d",
+"10 Millones de euros reservados en la sección “diversas consejerías”"
+],
+[
+"d",
+"22 Altos cargos. El 15% del total de altos cargos del Gobierno"
+],
+[
+"p",
+"Presidencia, además, concentra 22 altos cargos, la cifra más alta entre las consejerías. El análisis sitúa a Canarias entre las comunidades con mayor gasto relativo en alta dirección: con el presupuesto inicial de 2025, ese gasto equivalía al 0,116 % del PIB, frente al 0,064 % del conjunto autonómico. Para 2026, el cálculo subía al 0,123 %. No es un dato exclusivo de Presidencia, pero sí pone en contexto el tamaño de la estructura política que el Gobierno mantiene."
+],
+[
+"s",
+"Congelar el sueldo da para una noticia. Explicar por qué crece la maquinaria, cómo se reparten sus diez millones de reserva y qué trabajo produce debería dar para un presupuesto transparente."
+]
+],
+[
+[
+"h",
+"Radio Televisión Canaria: a-paga y vámonos."
+],
+[
+"p",
+"La sección de Presidencia incluye la financiación de Radiotelevisión Canaria. En el proyecto de 2027 aparecen 60,9 millones para el ente público: prácticamente la misma dotación inicial que en 2023 y, según nuestro análisis, con una pérdida aproximada del 10 % de poder adquisitivo durante ese periodo."
+],
+[
+"p",
+"En el mismo presupuesto, el programa de asistencia política al presidente ha pasado de 5,4 millones en 2023 a 19,4 millones en 2027. Una estructura crece; la dotación inicial de la otra permanece congelada."
+],
+[
+"p",
+"La cifra inicial tampoco refleja lo ocurrido en los últimos ejercicios. En 2024, se añadieron 19,3 millones mediante modificaciones y el gasto reconocido llegó a 80,2 millones. En 2025, las modificaciones sumaron otros 22,2 millones y el gasto reconocido alcanzó 83,1 millones. La propuesta de 2027 vuelve a empezar en 60,9 millones: 22,2 millones menos que el gasto reconocido en 2025."
+],
+[
+"s",
+"El proyecto anuncia 60,9 millones. La experiencia presupuestaria reciente obliga a preguntar cuánto terminará costando la RTVC y por qué el Gobierno vuelve a empezar con una cantidad que ya quedó muy por debajo del gasto reconocido."
+]
+],
+[
+[
+"h",
+"A la orden Presidente."
+],
+[
+"p",
+"Presidencia reúne 22 altos cargos: el 15 % de todos los contabilizados en el Gobierno. Y lo hace con apenas el 2,1 % del presupuesto de las consejerías. Dicho claro: pocas áreas concentran tanto personal de alta dirección en relación con el dinero que gestionan."
+],
+[
+"p",
+"La comparación ayuda a verlo. En Sanidad hay 227 millones de presupuesto por cada alto cargo y en Educación, 165 millones. En Presidencia, 10,1 millones. No significa que ese dinero sea el sueldo de nadie: muestra cuántos altos cargos se agrupan por cada volumen de presupuesto. La Presidencia es la excepción en la que la dirección política se concentra."
+],
+[
+"p",
+"También crece el dinero destinado a esa estructura. Los programas de dirección política de Presidencia pasan de 22,5 millones en 2026 a 26,8 millones en el proyecto de 2027. En 2026 ya representaban el 41 % del gasto de dirección política de todas las consejerías."
+],
+[
+"p",
+"La explicación oficial puede hablar de coordinación y apoyo al Gobierno. La pregunta política sigue en pie:"
+],
+[
+"s",
+"¿Por qué la Presidencia necesita concentrar una parte tan alta de los cargos de dirección, mientras las áreas que atienden derechos y servicios sostienen otra escala de gestión?"
+],
+[
+"d",
+"26,8 Millones de euros en programas de dirección política de Presidencia en 2027"
+]
+],
+[
+[
+"h",
+"El poder, también se presupuesta."
+],
+[
+"p",
+"Los 226,9 millones de Presidencia no son una chequera personal del presidente: buena parte sostiene servicios comunes del Gobierno y la radiotelevisión pública. La crítica está en otro sitio. Al separar esas partidas, la Presidencia en sentido estricto ha aumentado su capacidad de gasto real un 64 % desde 2023. No crece solo una nómina: crece la estructura que coordina, comunica y marca las prioridades del Ejecutivo."
+],
+[
+"p",
+"Eso también es poder material. Quien decide qué se comunica, qué se convierte en noticia institucional y qué asuntos ocupan el escaparate no reparte únicamente campañas: disputa la atención pública. Y esa disputa no afecta a todo el mundo por igual. Quien tiene menos tiempo, menos recursos o menos acceso a información clara depende más de lo que logra abrirse paso entre la propaganda, el ruido y la agenda oficial. En un archipiélago desigual y fragmentado, controlar el foco también ayuda a decidir qué problemas quedan en el centro y cuáles vuelven a la vida privada de cada hogar."
+],
+[
+"p",
+"Por eso no basta con congelar el sueldo del presidente ni con presentar el presupuesto total como si cada euro estuviera bajo su mando directo. Hay que mirar qué aparato político se fortalece, qué relato puede sostener y qué derechos siguen esperando una respuesta que se note en la vida cotidiana."
+],
+[
+"s",
+"La austeridad se anuncia en una nómina. El poder se organiza en el resto del presupuesto."
+]
+],
+[
+[
+"h",
+"A lo largo de cada sección se han incorporado los principales hallazgos y conclusiones, el resto lo dejamos a criterio de la persona lectora."
+]
+],
+[
+[
+"h",
+"Caso Acento"
+],
+[
+"p",
+"Durante el análisis y la redacción de este informe se han obtenido indicios que han dado lugar a la apertura de una nueva investigación."
+],
+[
+"p",
+"Para garantizar la investigación, hemos decidido no incluirlo."
+],
+[
+"s",
+"Aún."
+]
+],
+[
+[
+"h",
+"Un informe hecho con casi tan mala leche como los presupuestos."
+]
+],
+[]
+]
+}

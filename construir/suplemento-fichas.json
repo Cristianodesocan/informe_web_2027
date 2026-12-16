@@ -1,0 +1,781 @@
+[
+ {
+  "pagina": 2,
+  "num": "1",
+  "nombre": "ALICIA VANOOSTENDE",
+  "grupo": "PSOE",
+  "patrimonio": "422.000€",
+  "salario": "56.756€",
+  "inmuebles": "15",
+  "viviendas": "10",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2015-2019",
+    "cargo": "Consejera",
+    "lugar": "Cabildo de La Palma"
+   },
+   {
+    "fechas": "2019-2023",
+    "cargo": "Consejera",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Concejala",
+    "lugar": "Los Llanos de Aridane"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 3,
+  "num": "2",
+  "nombre": "NICASIO JESÚS GALVÁN",
+  "grupo": "VOX",
+  "patrimonio": "642.781€",
+  "salario": "74.354€",
+  "inmuebles": "15",
+  "viviendas": "8",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2011-2021",
+    "cargo": "Bankia S.A",
+    "lugar": ""
+   },
+   {
+    "fechas": "2021",
+    "cargo": "Caixabank S.A",
+    "lugar": ""
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 4,
+  "num": "3",
+  "nombre": "ANA ORAMAS",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "44.596€",
+  "salario": "74.354€",
+  "inmuebles": "11",
+  "viviendas": "7",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1999-2007",
+    "cargo": "Alcaldesa",
+    "lugar": "San Cristóbal de La Laguna"
+   },
+   {
+    "fechas": "2007-2023",
+    "cargo": "Diputada",
+    "lugar": "Congreso de los Diputados"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 5,
+  "num": "4",
+  "nombre": "MARCOS BERGAZ",
+  "grupo": "PSOE",
+  "patrimonio": "147.863€",
+  "salario": "56.756€",
+  "inmuebles": "10",
+  "viviendas": "5",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2007-2008",
+    "cargo": "Concejal",
+    "lugar": "Arrecife"
+   },
+   {
+    "fechas": "2019-Actualidad",
+    "cargo": "Concejal",
+    "lugar": "Teguise"
+   },
+   {
+    "fechas": "2015-2023",
+    "cargo": "Consejero",
+    "lugar": "Cabildo de Lanzarote"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 6,
+  "num": "5",
+  "nombre": "MARIO CABRERA",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "0€",
+  "salario": "74.354€",
+  "inmuebles": "5",
+  "viviendas": "5",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1991-2003",
+    "cargo": "Consejero",
+    "lugar": "Cabildo de Fuerteventura"
+   },
+   {
+    "fechas": "2003-2015",
+    "cargo": "Presidente",
+    "lugar": "Cabildo de Fuerteventura"
+   },
+   {
+    "fechas": "2015-Actualidad",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 7,
+  "num": "6",
+  "nombre": "CASIMIRO CURBELO",
+  "grupo": "ASG",
+  "patrimonio": "126.650€",
+  "salario": "74.354€",
+  "inmuebles": "10",
+  "viviendas": "4",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1983-1987",
+    "cargo": "Alcalde",
+    "lugar": "San Sebastián de La Gomera"
+   },
+   {
+    "fechas": "1991-Actualidad",
+    "cargo": "Presidente",
+    "lugar": "Cabildo de La Gomera"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 8,
+  "num": "7",
+  "nombre": "SONSOLES MARTIN",
+  "grupo": "PP",
+  "patrimonio": "37.954€",
+  "salario": "56.756€",
+  "inmuebles": "8",
+  "viviendas": "4",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2003-2023",
+    "cargo": "Concejal",
+    "lugar": "Telde"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 9,
+  "num": "8",
+  "nombre": "FERNANDO ENSEÑAT",
+  "grupo": "PP",
+  "patrimonio": "181.813€",
+  "salario": "56.756€",
+  "inmuebles": "7",
+  "viviendas": "4",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2006-2019",
+    "cargo": "Gestor administrativo",
+    "lugar": ""
+   },
+   {
+    "fechas": "2019-Actualidad",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 10,
+  "num": "9",
+  "nombre": "NIEVES LADY BARRET0",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "18.274€",
+  "salario": "73.861€",
+  "inmuebles": "5",
+  "viviendas": "4",
+  "equivale": "Equivale a 4,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2011-2015",
+    "cargo": "Alcaldesa",
+    "lugar": "Villa de Mazo"
+   },
+   {
+    "fechas": "2015-2019",
+    "cargo": "Consejera",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2019-2023",
+    "cargo": "Consejera",
+    "lugar": "Cabildo de La Palma"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada y consejera",
+    "lugar": "Parlamento de Canarias y Gobierno de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 11,
+  "num": "10",
+  "nombre": "MÓNICA MUÑOZ",
+  "grupo": "PP",
+  "patrimonio": "97.600€",
+  "salario": "56.756€",
+  "inmuebles": "7",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2013-2023",
+    "cargo": "Presidenta",
+    "lugar": "Asociación de Empresarios de San Gregorio"
+   },
+   {
+    "fechas": "2020-2023",
+    "cargo": "CEO",
+    "lugar": "Dámaso Abogados y Asesores SL"
+   },
+   {
+    "fechas": "2021-2023",
+    "cargo": "Miembro",
+    "lugar": "Confederación de Empresarios de Canarias"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 12,
+  "num": "11",
+  "nombre": "JOSE ALBERTO DÍAZ-ESTÉBANEZ",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "28.000€",
+  "salario": "56.756€",
+  "inmuebles": "6",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1995-2003",
+    "cargo": "Concejal",
+    "lugar": "Santa Cruz de Tenerife"
+   },
+   {
+    "fechas": "2003-2007",
+    "cargo": "Director general",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2007-2011, 2013-2019",
+    "cargo": "Concejal",
+    "lugar": "Santa Cruz de Tenerife"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 13,
+  "num": "12",
+  "nombre": "JAVIER PÉREZ LLAMAS",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "46.034€",
+  "salario": "56.756€",
+  "inmuebles": "4",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1990-1998",
+    "cargo": "Cartero",
+    "lugar": "Correos"
+   },
+   {
+    "fechas": "2002-2012",
+    "cargo": "Director oficina",
+    "lugar": "Cajacanarias"
+   },
+   {
+    "fechas": "2013-Actualidad",
+    "cargo": "Director oficina",
+    "lugar": "Caixabank"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 14,
+  "num": "13",
+  "nombre": "RAQUEL DÍAZ",
+  "grupo": "PP",
+  "patrimonio": "5.058€",
+  "salario": "56.756€",
+  "inmuebles": "4",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1999-2019",
+    "cargo": "Técnica",
+    "lugar": "Cámara de Comercio de Santa Cruz de Tenerife"
+   },
+   {
+    "fechas": "2019-2023",
+    "cargo": "Consejera",
+    "lugar": "Cabildo de La Palma"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 15,
+  "num": "14",
+  "nombre": "JACOB QADRI",
+  "grupo": "PP",
+  "patrimonio": "12.345€",
+  "salario": "56.756€",
+  "inmuebles": "3",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2006-2013",
+    "cargo": "Farmaceútico",
+    "lugar": ""
+   },
+   {
+    "fechas": "2011-2013",
+    "cargo": "Teniente Alcalde",
+    "lugar": "Barlovento"
+   },
+   {
+    "fechas": "2013-2023",
+    "cargo": "Alcalde",
+    "lugar": "Barlovento"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 16,
+  "num": "15",
+  "nombre": "LUZ REVERÓN",
+  "grupo": "PP",
+  "patrimonio": "88.852€",
+  "salario": "74.354€",
+  "inmuebles": "3",
+  "viviendas": "3",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2007-2011",
+    "cargo": "Teniente Alcalde y Concejala",
+    "lugar": "Santa Cruz de Tenerife"
+   },
+   {
+    "fechas": "2012-2014",
+    "cargo": "Directora Insular",
+    "lugar": "AGE en la Gomera"
+   },
+   {
+    "fechas": "2014-2016",
+    "cargo": "Delegada autonómica",
+    "lugar": "TRAGSA"
+   },
+   {
+    "fechas": "2017-Actualidad",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 17,
+  "num": "16",
+  "nombre": "LUCÍA OLGA TEJERA",
+  "grupo": "PSOE",
+  "patrimonio": "20.680€",
+  "salario": "56.756€",
+  "inmuebles": "3",
+  "viviendas": "3",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2019-Actualidad",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   },
+   {
+    "fechas": "",
+    "cargo": "",
+    "lugar": "",
+    "nota": "No consta más experiencia profesional."
+   }
+  ]
+ },
+ {
+  "pagina": 18,
+  "num": "17",
+  "nombre": "SOCORRO BEATO",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "80.484€",
+  "salario": "56.756€",
+  "inmuebles": "6",
+  "viviendas": "2",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2005-2011",
+    "cargo": "Inspectora General",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2011-2013",
+    "cargo": "Jefa de Servicio",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2013-2015",
+    "cargo": "Directora General",
+    "lugar": "Santa Cruz de Tenerife"
+   },
+   {
+    "fechas": "2011-2015, 2019-Actualidad",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 19,
+  "num": "18",
+  "nombre": "CARLOS ESTER",
+  "grupo": "PP",
+  "patrimonio": "1.661€",
+  "salario": "56.756€",
+  "inmuebles": "5",
+  "viviendas": "2",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1997-1998",
+    "cargo": "Turismo",
+    "lugar": ""
+   },
+   {
+    "fechas": "2011-2015",
+    "cargo": "Concejal",
+    "lugar": "Las Palmas de Gran Canaria"
+   },
+   {
+    "fechas": "2015-2019",
+    "cargo": "Consejero",
+    "lugar": "Cabildo de Gran Canaria"
+   },
+   {
+    "fechas": "2003-2011, 2019-Actualidad",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 20,
+  "num": "19",
+  "nombre": "FERNANDO CLAVIJO",
+  "grupo": "COALICIÓN CANARIA",
+  "patrimonio": "15.000€",
+  "salario": "79.926€",
+  "inmuebles": "5",
+  "viviendas": "2",
+  "equivale": "Equivale a 4,68 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2003",
+    "cargo": "Concejal",
+    "lugar": "San Cristobal de La Laguna"
+   },
+   {
+    "fechas": "2008-2015",
+    "cargo": "Alcalde",
+    "lugar": "San Cristobal de La Laguna"
+   },
+   {
+    "fechas": "2015-2019",
+    "cargo": "Presidente",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2019-2023",
+    "cargo": "Senador",
+    "lugar": "Senado"
+   },
+   {
+    "fechas": "2023-Actualidad",
+    "cargo": "Presidente y Diputado",
+    "lugar": "Gobierno de Canarias y Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 21,
+  "num": "20",
+  "nombre": "MANUEL HERNÁNDEZ",
+  "grupo": "PSOE",
+  "patrimonio": "11.000€",
+  "salario": "56.756€",
+  "inmuebles": "3",
+  "viviendas": "2",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2016-2019, 2021-2023",
+    "cargo": "Funcionario",
+    "lugar": "Consorcio de Abastecimiento de Aguas de Fuerteventura"
+   },
+   {
+    "fechas": "2019-2023",
+    "cargo": "Consejero",
+    "lugar": "Cabildo de Fuerteventura"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 22,
+  "num": "21",
+  "nombre": "MANUEL PLASENCIA",
+  "grupo": "PSOE",
+  "patrimonio": "45.300€",
+  "salario": "56.756€",
+  "inmuebles": "3",
+  "viviendas": "2",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2000-Actualidad",
+    "cargo": "Alcalde",
+    "lugar": "Alajeró"
+   },
+   {
+    "fechas": "2023-Actualidad",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 23,
+  "num": "22",
+  "nombre": "PATRICIA HERNÁNDEZ",
+  "grupo": "PSOE",
+  "patrimonio": "4.200€",
+  "salario": "74.354€",
+  "inmuebles": "3",
+  "viviendas": "2",
+  "equivale": "Equivale a 4,35 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2004-2011",
+    "cargo": "Senadora",
+    "lugar": "Senado"
+   },
+   {
+    "fechas": "2011-2015",
+    "cargo": "Diputada",
+    "lugar": "Congreso de los Diputados"
+   },
+   {
+    "fechas": "2015-2016",
+    "cargo": "Vicepresidenta y consejera",
+    "lugar": "Gobierno de Canarias"
+   },
+   {
+    "fechas": "2015-Actualidad",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 24,
+  "num": "23",
+  "nombre": "PAULA JOVER",
+  "grupo": "VOX",
+  "patrimonio": "28.846€",
+  "salario": "56.756€",
+  "inmuebles": "3",
+  "viviendas": "2",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2016-2017",
+    "cargo": "Letrada",
+    "lugar": "Servicio de Empleo Público Estatal"
+   },
+   {
+    "fechas": "Sin fecha específica",
+    "cargo": "Técnica Superior",
+    "lugar": "Consorcio de la Zona Especial Canaria"
+   },
+   {
+    "fechas": "2020-2023",
+    "cargo": "Secretaria",
+    "lugar": "Escuela de Servicios Sanitarios y Sociales de Canarias"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 25,
+  "num": "24",
+  "nombre": "RAFAEL NOGALES",
+  "grupo": "PSOE",
+  "patrimonio": "408.700€",
+  "salario": "56.756€",
+  "inmuebles": "9",
+  "viviendas": "1",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "1983-1987",
+    "cargo": "Personal laboral",
+    "lugar": "Cabildo de Fuerteventura"
+   },
+   {
+    "fechas": "1987-1991, 1995-1999, 2003-2007",
+    "cargo": "Concejal",
+    "lugar": "Puerto del Rosario"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 26,
+  "num": "25",
+  "nombre": "JENNIFER CURBELO",
+  "grupo": "PP",
+  "patrimonio": "3504€",
+  "salario": "56.756€",
+  "inmuebles": "8",
+  "viviendas": "1",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2015-2023",
+    "cargo": "Asesora de Alcaldía",
+    "lugar": "Santiago del Teide"
+   },
+   {
+    "fechas": "Sin fecha específica",
+    "cargo": "Abogada",
+    "lugar": "Bufete Inurria"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputada",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ },
+ {
+  "pagina": 27,
+  "num": "26",
+  "nombre": "MANUEL FUMERO",
+  "grupo": "PSOE",
+  "patrimonio": "234.589€",
+  "salario": "56.756€",
+  "inmuebles": "4",
+  "viviendas": "0",
+  "equivale": "Equivale a 3,32 veces el SMI anual en España",
+  "trayectoria": [
+   {
+    "fechas": "2003-2015",
+    "cargo": "Alcalde",
+    "lugar": "Vilaflor de Chasna"
+   },
+   {
+    "fechas": "Sin fecha específica",
+    "cargo": "Secretario y Presidente",
+    "lugar": "Cooperativa Cocarmen"
+   },
+   {
+    "fechas": "2023",
+    "cargo": "Diputado",
+    "lugar": "Parlamento de Canarias"
+   }
+  ]
+ }
+]
