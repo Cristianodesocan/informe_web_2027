@@ -23,6 +23,7 @@ Genera:
   ../2-pegar-en-divi/DIVI_suplemento_grandes_tenedores.html    (módulo Código: el suplemento)
   ../2-pegar-en-divi/plan-b/                                   (si Divi corta algún módulo)
   ../3-vista-previa/vista-previa-visor-2027.html               (prueba local con CSS hostil de Divi)
+  ../index.html                                                (página autónoma con los dos módulos, para GitHub Pages)
 
 Y comprueba las reglas de Divi: ni «<» ni «&» en el JavaScript, marca de cierre
 única, sintaxis válida con node --check, ningún «&» suelto en el HTML.
@@ -40,6 +41,7 @@ SUBIR = os.path.join(RAIZ, "1-subir-a-wordpress")
 DIVI = os.path.join(RAIZ, "2-pegar-en-divi")
 PLAN_B = os.path.join(DIVI, "plan-b")
 PREVIA = os.path.join(RAIZ, "3-vista-previa", "vista-previa-visor-2027.html")
+INDEX = os.path.join(RAIZ, "index.html")
 MODULO = os.path.join(DIVI, "DIVI_informe_presupuestos_2027_visor.html")
 MODULO_SUP = os.path.join(DIVI, "DIVI_suplemento_grandes_tenedores.html")
 REVISADO = os.path.join(AQUI, "texto-revisado.json")
@@ -280,6 +282,45 @@ def comprueba(doc, nombre, marca, con_js=True):
     return not errores
 
 
+PAGINA_INDEX = """<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOLA? CANARIAS · Informe de Presupuestos 2027 · ODESOCAN</title>
+<meta name="description" content="Visor interactivo del Informe de Presupuestos Generales de Canarias 2027 de ODESOCAN y de su Suplemento «Grandes tenedores».">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HOLA? CANARIAS · Informe de Presupuestos 2027">
+<meta property="og:description" content="El Gobierno invita. Tú pagas. El presupuesto electoral, partida a partida. Con el Suplemento «Grandes tenedores».">
+<meta property="og:image" content="1-subir-a-wordpress/hc27-p01-m.webp">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E30613'/%3E%3Ctext x='16' y='24' font-family='Impact,Arial' font-size='22' fill='white' text-anchor='middle'%3E%3F%3C/text%3E%3C/svg%3E">
+<style>
+/* Página autónoma: los dos módulos de Divi, uno debajo del otro, sin el resto de la web */
+html{background:#0A0A0A}
+body{margin:0;background:#0A0A0A}
+.odc-pagina-pie{padding:2rem 1.25rem 2.5rem;background:#0A0A0A;border-top:4px solid #E30613;color:#ECECEC;font:400 .9375rem/1.6 'Public Sans',Arial,Helvetica,sans-serif;text-align:center}
+.odc-pagina-pie p{max-width:52rem;margin:0 auto .5rem}
+.odc-pagina-pie b{color:#fff;font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:1.25rem;font-weight:400;letter-spacing:.02em;text-transform:uppercase}
+.odc-pagina-pie a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.odc-pagina-pie a:hover{color:#FF6B73}
+.odc-pagina-pie a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+__MODULO__
+__SUPLEMENTO__
+</main>
+<footer class="odc-pagina-pie">
+<p><b>ODESOCAN</b> · Observatorio de Derechos Sociales de Canarias</p>
+<p>Descarga el <a href="1-subir-a-wordpress/__PDF__">informe completo en PDF</a> y el <a href="1-subir-a-wordpress/__PDF_SUP__">Suplemento «Grandes tenedores» en PDF</a>. Más en <a href="https://odesocan.org">odesocan.org</a>.</p>
+</footer>
+</body>
+</html>
+"""
+
+
 PREVIA_ENVOLTORIO = """<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -401,6 +442,12 @@ def main():
     plan_b(modulo)
     plan_b(suplemento, "suplemento", "#odc-hc27s", "Portada animada y lector del suplemento para un módulo Código de Divi")
     open(PREVIA, "w", encoding="utf-8").write(previa)
+    pagina = (PAGINA_INDEX.replace("__MODULO__", construye("1-subir-a-wordpress/", cfg, js))
+              .replace("__SUPLEMENTO__", construye_suplemento("1-subir-a-wordpress/"))
+              .replace("__PDF__", C.PDF).replace("__PDF_SUP__", S.PDF))
+    ok = comprueba(pagina, "index.html", "ODC-HC27-FIN") and ok
+    ok = comprueba(pagina, "index.html", "ODC-HC27S-FIN") and ok
+    open(INDEX, "w", encoding="utf-8").write(pagina)
     print(f"hc27-texto.txt: {os.path.getsize(TEXTO)/1024:.0f} KB")
     for clave, t in cfg["temas"].items():
         print(f"  tema {clave:14} {len(t['p']):3} págs.")

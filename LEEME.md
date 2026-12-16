@@ -112,6 +112,7 @@ completo, justo debajo). Tiene dos partes:
 | `1-subir-a-wordpress/` | **Los 435 archivos que se suben** (unos 54 MB). Del informe, 112 páginas × 3 tamaños (`hc27-…`), su texto (`hc27-texto.txt`) y su PDF. Del suplemento, 32 páginas × 3 tamaños (`hc27s-…`) y su PDF |
 | `2-pegar-en-divi/` | **Los dos módulos**: `DIVI_informe_presupuestos_2027_visor.html` (73 KB) y `DIVI_suplemento_grandes_tenedores.html` (82 KB) |
 | `2-pegar-en-divi/plan-b/` | Por si Divi corta alguno de los dos (§4) |
+| `index.html` | Página autónoma con los dos módulos y un pie con los PDF, para verla en GitHub Pages o en local. La genera `construir.py` |
 | `3-vista-previa/` | Los dos módulos, uno debajo del otro, en una página que imita los estilos de Divi |
 | `construir/` | Todo lo necesario para rehacerlo (§6) |
 | `erratas-detectadas.md` | Erratas e incoherencias de los dos PDF |
@@ -129,7 +130,9 @@ carpeta del proyecto:
 python3 -m http.server 8727
 ```
 
-Y abrir `http://127.0.0.1:8727/3-vista-previa/vista-previa-visor-2027.html`.
+Y abrir `http://127.0.0.1:8727/` (la página autónoma, `index.html`) o
+`http://127.0.0.1:8727/3-vista-previa/vista-previa-visor-2027.html` (la
+prueba con los estilos de Divi).
 
 ## 3. Publicarlo
 
