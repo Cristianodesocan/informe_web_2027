@@ -9,6 +9,8 @@ odesocan.org con Divi Builder.
 
 [`index.html`](index.html) es una página autónoma con los dos módulos, uno
 debajo del otro, que carga las imágenes y los PDF del propio repositorio.
+En el móvil en vertical, el informe pasa a scroll vertical, con las páginas
+una debajo de otra, y el suplemento se lee página a página.
 Para verla publicada, se activa GitHub Pages en *Settings > Pages > Build and
 deployment*, con «Deploy from a branch», la rama `main` y la carpeta `/
 (root)`. Queda en

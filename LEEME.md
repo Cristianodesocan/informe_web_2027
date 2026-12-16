@@ -44,6 +44,20 @@ buscas?». Incluye:
   lo dejaste»**.
 - Si el módulo llega cortado, a los 15 segundos aparece un aviso con el
   enlace al PDF.
+- **En el móvil en vertical, las páginas van en scroll vertical.** Las 112
+  páginas se ponen una debajo de otra, a todo el ancho, para bajar con el
+  dedo como en una revista digital:
+  - van dentro de un marco del alto de la pantalla, así que el suplemento
+    sigue quedando debajo;
+  - cada capítulo lleva su rótulo («06 · Sanidad»);
+  - la barra inferior dice por qué página y capítulo se va;
+  - al tocar una página se abre ampliada;
+  - solo se descargan las páginas cercanas a las que se están viendo.
+
+  Siguen funcionando el sumario, el buscador, los temas (atenúan las páginas
+  que no tratan el tema), el plátano pulsable y los enlaces a cada página. Al
+  girar el móvil en horizontal vuelve el visor de página a página, en la misma
+  página, y al revés. Es el mismo módulo: no hay nada más que pegar.
 
 **El Suplemento «Grandes tenedores»** (segundo módulo Código de ancho
 completo, justo debajo). Tiene dos partes:
@@ -110,7 +124,7 @@ completo, justo debajo). Tiene dos partes:
 | Carpeta | Qué hay |
 |---|---|
 | `1-subir-a-wordpress/` | **Los 435 archivos que se suben** (unos 54 MB). Del informe, 112 páginas × 3 tamaños (`hc27-…`), su texto (`hc27-texto.txt`) y su PDF. Del suplemento, 32 páginas × 3 tamaños (`hc27s-…`) y su PDF |
-| `2-pegar-en-divi/` | **Los dos módulos**: `DIVI_informe_presupuestos_2027_visor.html` (73 KB) y `DIVI_suplemento_grandes_tenedores.html` (82 KB) |
+| `2-pegar-en-divi/` | **Los dos módulos**: `DIVI_informe_presupuestos_2027_visor.html` (81 KB) y `DIVI_suplemento_grandes_tenedores.html` (82 KB) |
 | `2-pegar-en-divi/plan-b/` | Por si Divi corta alguno de los dos (§4) |
 | `index.html` | Página autónoma con los dos módulos y un pie con los PDF, para verla en GitHub Pages o en local. La genera `construir.py` |
 | `3-vista-previa/` | Los dos módulos, uno debajo del otro, en una página que imita los estilos de Divi |
@@ -307,6 +321,14 @@ Divi, a 1.440 × 900 y en móvil (375 × 812).
 **Visor del informe**:
 
 - arranca y las 13 zonas del plátano llevan a su página;
+- en móvil vertical (375 × 812), el scroll vertical cabe en una pantalla,
+  con la barra inferior en una línea:
+  - al bajar, la barra dice la página y el capítulo;
+  - solo se cargan las páginas cercanas;
+  - el plátano salta a la página 19, enseñando su rótulo de capítulo;
+  - tocar una página abre la lupa;
+  - el tema «Vivienda» marca 17 páginas;
+  - al girar a horizontal y volver, se conserva la página;
 - funcionan los tickets del sumario, el buscador («antidepresivos»: 6 veces
   en 3 páginas), los temas y el panel de texto con titulares, datos y listas;
 - un enlace a una página (`#hc27-p30`) abre el visor en ella y lo deja a la
@@ -338,7 +360,7 @@ Divi, a 1.440 × 900 y en móvil (375 × 812).
 
 Sin probar, porque no se puede desde aquí:
 
-- **El guardado en el Divi de producción**, con módulos de 73 y 82 KB. Para
+- **El guardado en el Divi de producción**, con módulos de 81 y 82 KB. Para
   eso está el plan B.
 - **La fluidez del pase de página en móviles modestos.** Cada fotograma
   recalcula recortes y sombras; en un ordenador va suelto, pero hay que
