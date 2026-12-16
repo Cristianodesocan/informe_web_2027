@@ -13,14 +13,19 @@ Después de editarlo: python3 construir.py
 
 TOTAL_PAGINAS = 112
 
-# Desde dónde cargan los dos módulos de Divi sus imágenes, su texto y sus PDF.
-# Ahora se sirven desde el repositorio público de GitHub a través de jsDelivr,
-# fijados en la etiqueta v1.0.0: así la web no cambia aunque se toque la rama main.
-# Si cambian los materiales de «1-subir-a-wordpress/», se crea una etiqueta nueva
-# (git tag -a v1.1.0 ... y git push origin v1.1.0), se cambia aquí y se reconstruye.
-# Si algún día se suben a WordPress, aquí va su carpeta, por ejemplo
+# Desde dónde cargan los dos módulos de Divi sus imágenes y su texto, y desde
+# dónde se descargan los PDF. Se sirven desde el repositorio público de GitHub a
+# través de jsDelivr, que no sirve paquetes de más de 50 MB. Por eso los
+# materiales van en dos etiquetas aparte, sin el resto del repositorio:
+# imágenes y texto en una, los dos PDF en otra. Las crea publicar_cdn.py.
+# Las etiquetas no cambian, así que la web no cambia aunque se toque main.
+# Si cambian los materiales de «1-subir-a-wordpress/»: commit, después
+# python3 publicar_cdn.py 1.2 --subir, se cambian estas dos líneas por lo que
+# diga el script y se reconstruye.
+# Si algún día se suben a WordPress, las dos llevan su carpeta, por ejemplo
 # "https://odesocan.org/wp-content/uploads/2026/12/".
-BASE_PRODUCCION = "https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/"
+BASE_PRODUCCION = "https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@cdn-materiales-v1.1/"
+BASE_PDF_PRODUCCION = "https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@cdn-pdf-v1.1/"
 
 PDF = "hc27-informe-presupuestos-2027.pdf"
 TEXTO = "hc27-texto.txt"

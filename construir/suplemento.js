@@ -858,8 +858,8 @@
   window.addEventListener('pointerup', function () { arrastre = null; marcoLupa.style.cursor = ''; });
 
   /* ---------- arranque ---------- */
-  var pdf = BASE + (root.getAttribute('data-archivo-pdf') || '');
-  todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
+  var pdf = root.getAttribute('data-archivo-pdf') || '';
+  if (pdf) todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
   doble = mqDoble ? mqDoble.matches : true;
   root.classList.toggle('es-doble', doble);
   calculaVistas();

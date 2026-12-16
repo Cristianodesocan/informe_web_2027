@@ -159,11 +159,11 @@ def sumario_html():
     return "\n".join(filas)
 
 
-def construye(base, cfg, script):
+def construye(base, cfg, script, base_pdf=None):
     s = open(os.path.join(AQUI, "plantilla.html"), encoding="utf-8").read()
     pdf_mb = os.path.getsize(os.path.join(SUBIR, C.PDF)) / 1e6
     reemplazos = {
-        "{{VERSION}}": VERSION, "{{BASE}}": base, "{{TEXTO}}": C.TEXTO, "{{PDF}}": C.PDF,
+        "{{VERSION}}": VERSION, "{{BASE}}": base, "{{TEXTO}}": C.TEXTO, "{{PDF_URL}}": (base_pdf or base) + C.PDF,
         "{{PDF_MB}}": f"{pdf_mb:.0f}", "{{TOTAL}}": str(C.TOTAL_PAGINAS),
         "{{ALT_PORTADA}}": e("Página 1 de %d (Portada). %s" % (C.TOTAL_PAGINAS, C.DESCRIPCIONES[1])),
         "{{TEMAS_HTML}}": temas_html(cfg), "{{SUMARIO_HTML}}": sumario_html(), "{{SCRIPT}}": script,
@@ -224,7 +224,7 @@ def suplemento_datos():
     return textos, etiquetas, alt
 
 
-def construye_suplemento(base):
+def construye_suplemento(base, base_pdf=None):
     textos, etiquetas, alt = suplemento_datos()
     cfg = {"total": S.TOTAL_PAGINAS, "prefijo": S.PREFIJO, "textos": textos, "etiquetas": etiquetas,
            "alt": alt, "desc": {str(k): v for k, v in S.DESCRIPCIONES.items()}}
@@ -237,7 +237,7 @@ def construye_suplemento(base):
     mb = os.path.getsize(os.path.join(SUBIR, S.PDF)) / 1e6
     s = open(os.path.join(AQUI, "plantilla-suplemento.html"), encoding="utf-8").read()
     reemplazos = {
-        "{{VERSION}}": VERSION, "{{BASE}}": base, "{{PDF}}": S.PDF, "{{PDF_MB}}": f"{mb:.1f}".replace(".", ","),
+        "{{VERSION}}": VERSION, "{{BASE}}": base, "{{PDF_URL}}": (base_pdf or base) + S.PDF, "{{PDF_MB}}": f"{mb:.1f}".replace(".", ","),
         "{{TOTAL}}": str(S.TOTAL_PAGINAS), "{{ANTE}}": e(P["ante"]), "{{TITULO_1}}": e(P["titulo"][0]),
         "{{TITULO_2}}": e(P["titulo"][1]), "{{SUBTITULO}}": e(P["subtitulo"]), "{{DESCRIPCION}}": e(P["descripcion"]), "{{FUENTE}}": e(P["fuente"]),
         "{{CIFRAS}}": cifras, "{{BOTON}}": e(P["boton"]), "{{SELLO}}": e(P["sello"]),
@@ -427,8 +427,8 @@ def main():
     cfg = config(paginas)
     js = open(os.path.join(AQUI, "visor.js"), encoding="utf-8").read()
     js = js.replace("/*CONFIG*/", json.dumps(cfg, ensure_ascii=False, separators=(",", ":")))
-    modulo = construye(C.BASE_PRODUCCION, cfg, js)
-    suplemento = construye_suplemento(C.BASE_PRODUCCION)
+    modulo = construye(C.BASE_PRODUCCION, cfg, js, C.BASE_PDF_PRODUCCION)
+    suplemento = construye_suplemento(C.BASE_PRODUCCION, C.BASE_PDF_PRODUCCION)
     previa = (PREVIA_ENVOLTORIO.replace("__MODULO__", construye("../1-subir-a-wordpress/", cfg, js))
               .replace("__SUPLEMENTO__", construye_suplemento("../1-subir-a-wordpress/")))
     ok = comprueba(modulo, "Módulo visor", "ODC-HC27-FIN")

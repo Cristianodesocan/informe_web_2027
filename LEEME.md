@@ -152,22 +152,37 @@ prueba con los estilos de Divi).
 
 1. **Los materiales ya están publicados.** Los dos módulos cargan sus
    imágenes, el texto y los PDF desde el repositorio público de GitHub a
-   través de jsDelivr, una red de distribución gratuita:
-   `https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/`.
-   No hay que subir nada a WordPress.
-   - **Van fijados en la etiqueta `v1.0.0`** del repositorio, así que la web
-     no cambia aunque se toque la rama `main`.
+   través de jsDelivr, una red de distribución gratuita. No hay que subir
+   nada a WordPress.
+   - **jsDelivr no sirve paquetes de más de 50 MB**, y el repositorio entero
+     ocupa unos 57 MB. Con el repositorio entero, jsDelivr responde «403
+     Package size exceeded» a una parte de los archivos y salen páginas en
+     blanco: es lo que pasó con la etiqueta `v1.0.0`, que ya no se usa.
+   - Por eso los materiales van en **dos etiquetas que solo los contienen a
+     ellos**, cada una por debajo del límite:
+     - `cdn-materiales-v1.1`, con las 432 imágenes y `hc27-texto.txt` (32 MB):
+       `https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@cdn-materiales-v1.1/`;
+     - `cdn-pdf-v1.1`, con los dos PDF (23 MB):
+       `https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@cdn-pdf-v1.1/`.
+   - **Las etiquetas no cambian**, así que la web no cambia aunque se toque la
+     rama `main`.
    - **El repositorio tiene que seguir siendo público.** Si se hace privado o
      se borra, la web se queda sin imágenes ni PDF.
-   - Para **cambiar los materiales**: se regeneran (§6), se suben a `main`,
-     se crea una etiqueta nueva (`git tag -a v1.1.0 -m "…"` y
-     `git push origin v1.1.0`), se cambia la etiqueta en `BASE_PRODUCCION` de
-     `construir/contenido.py`, se reconstruye y se vuelven a pegar los dos
-     módulos.
+   - **jsDelivr tampoco sirve archivos de más de 20 MB.** El PDF del informe
+     pesa 20,5 MB (19,5 MiB) y entra justo: si crece, hay que aligerarlo.
+   - Para **cambiar los materiales**: se regeneran (§6) y se suben a `main`.
+     Después se ejecuta `python3 construir/publicar_cdn.py 1.2 --subir`, que
+     crea y sube las dos etiquetas nuevas y dice qué poner en
+     `BASE_PRODUCCION` y `BASE_PDF_PRODUCCION` de `construir/contenido.py`.
+     Por último se reconstruye y se vuelven a pegar los dos módulos.
+   - Para **comprobar que jsDelivr sirve todo**, cada archivo tiene que
+     responder 200. Por ejemplo, para la página 4 del suplemento:
+     `curl -sI https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@cdn-materiales-v1.1/hc27s-p04.webp | head -1`.
 2. **Si se prefiere alojarlos en odesocan.org**, se sube
    `1-subir-a-wordpress/` entero a Medios > Añadir nuevo, o por FTP a
    `/wp-content/uploads/hola-canarias-2027/`. Después se pone esa carpeta en
-   `BASE_PRODUCCION`, se reconstruye y se vuelven a pegar los módulos.
+   `BASE_PRODUCCION` y en `BASE_PDF_PRODUCCION`, se reconstruye y se vuelven
+   a pegar los módulos.
    - El PDF del informe pesa 20,5 MB: comprueba antes el «Tamaño máximo de
      archivo» que indica Medios.
    - Si WordPress renombra algún archivo (`hc27-p01-1.webp`), hay que

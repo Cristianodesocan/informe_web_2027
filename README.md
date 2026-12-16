@@ -26,11 +26,16 @@ deployment*, con «Deploy from a branch», la rama `main` y la carpeta `/
 
 Los módulos cargan las imágenes, el texto y los PDF de
 [`1-subir-a-wordpress/`](1-subir-a-wordpress/) desde este mismo repositorio, a
-través de jsDelivr y fijados en la etiqueta `v1.0.0`:
-`https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/`.
-No hay que subir nada a WordPress, pero **el repositorio tiene que seguir
-siendo público**. Para alojarlos en odesocan.org, se cambia
-`BASE_PRODUCCION` en `construir/contenido.py` y se reconstruye.
+través de jsDelivr. Como jsDelivr no sirve repositorios de más de 50 MB, los
+materiales van en dos etiquetas que solo los contienen a ellos:
+
+- `cdn-materiales-v1.1`: las imágenes y el texto (32 MB);
+- `cdn-pdf-v1.1`: los dos PDF (23 MB).
+
+Las crea [`construir/publicar_cdn.py`](construir/publicar_cdn.py). No hay que
+subir nada a WordPress, pero **el repositorio tiene que seguir siendo
+público**. Para alojarlos en odesocan.org, se cambian `BASE_PRODUCCION` y
+`BASE_PDF_PRODUCCION` en `construir/contenido.py` y se reconstruye.
 
 Los pasos completos, con las comprobaciones después de publicar y el plan B,
 están en **[LEEME.md](LEEME.md)**.

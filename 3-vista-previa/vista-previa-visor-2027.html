@@ -222,7 +222,7 @@ html.odc-hc27-bloqueo,html.odc-hc27-bloqueo body{overflow:hidden !important}
 @media (max-height:31.25rem){#odc-hc27.es-inmersivo{--hc-resto:6.5rem}#odc-hc27.es-inmersivo .hc-barra{min-height:2.75rem;padding:.15rem .75rem}#odc-hc27.es-inmersivo .hc-logo-hola{font-size:1.1rem}#odc-hc27.es-inmersivo .hc-ante{display:none}#odc-hc27.es-inmersivo .hc-btn-txt{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}#odc-hc27.es-inmersivo .hc-btn{min-height:2.5rem;padding:0 .55rem}#odc-hc27.es-inmersivo .hc-escenario{padding:.4rem 3.75rem}#odc-hc27.es-inmersivo .hc-pie{flex-wrap:nowrap;min-height:2.75rem;padding:.35rem .75rem .2rem}#odc-hc27.es-inmersivo .hc-folio{font-size:1.25rem}#odc-hc27.es-inmersivo .hc-cap{font-size:.9375rem}#odc-hc27.es-inmersivo .hc-dato{display:none}}
 @media (prefers-reduced-motion:reduce){#odc-hc27 *,#odc-hc27-lupa *{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
 </style>
-<section id="odc-hc27" class="odc-hc27" data-base="../1-subir-a-wordpress/" data-texto="hc27-texto.txt" data-archivo-pdf="hc27-informe-presupuestos-2027.pdf" data-version="2026-12-16" data-estado="cargando" aria-label="HOLA? CANARIAS, Informe de Presupuestos Generales de Canarias 2027 de ODESOCAN: visor interactivo">
+<section id="odc-hc27" class="odc-hc27" data-base="../1-subir-a-wordpress/" data-texto="hc27-texto.txt" data-archivo-pdf="../1-subir-a-wordpress/hc27-informe-presupuestos-2027.pdf" data-version="2026-12-16" data-estado="cargando" aria-label="HOLA? CANARIAS, Informe de Presupuestos Generales de Canarias 2027 de ODESOCAN: visor interactivo">
   <header class="hc-barra">
     <a class="hc-logo" href="#hc27-p1" aria-label="HOLA? CANARIAS: ir a la portada"><span class="hc-logo-hola" aria-hidden="true">HOLA?</span><span class="hc-logo-can" aria-hidden="true">CANARIAS</span></a>
     <p class="hc-ante">Edición presupuestos · 2027</p>
@@ -1134,8 +1134,8 @@ html.odc-hc27-bloqueo,html.odc-hc27-bloqueo body{overflow:hidden !important}
   window.addEventListener('pointerup', function () { arrastre = null; marcoLupa.style.cursor = ''; });
 
   /* ---------- arranque ---------- */
-  var pdf = BASE + (root.getAttribute('data-archivo-pdf') || '');
-  todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
+  var pdf = root.getAttribute('data-archivo-pdf') || '';
+  if (pdf) todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
   construyeTira();
   cambiaRollo();
   if (mqRollo) {
@@ -1327,7 +1327,7 @@ html.odc-hc27s-bloqueo,html.odc-hc27s-bloqueo body{overflow:hidden !important}
 @media (max-height:31.25rem){#odc-hc27s.es-inmersivo{--hs-resto:6.5rem}#odc-hc27s.es-inmersivo .hs-barra{min-height:2.75rem;padding:.15rem .75rem}#odc-hc27s.es-inmersivo .hs-btn-txt{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}#odc-hc27s.es-inmersivo .hs-escenario{padding:.4rem 3.75rem}#odc-hc27s.es-inmersivo .hs-pie{flex-wrap:nowrap;min-height:2.75rem;padding:.35rem .75rem .2rem}#odc-hc27s.es-inmersivo .hs-folio{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){#odc-hc27s *,#odc-hc27s-lupa *{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
 </style>
-<section id="odc-hc27s" class="odc-hc27s es-doble" data-base="../1-subir-a-wordpress/" data-archivo-pdf="hc27s-grandes-tenedores.pdf" data-estado="cargando" aria-labelledby="hc27s-tit">
+<section id="odc-hc27s" class="odc-hc27s es-doble" data-base="../1-subir-a-wordpress/" data-archivo-pdf="../1-subir-a-wordpress/hc27s-grandes-tenedores.pdf" data-estado="cargando" aria-labelledby="hc27s-tit">
   <header class="hs-portada">
     <div class="hs-portada-in">
       <div class="hs-portada-txt">
@@ -2245,8 +2245,8 @@ html.odc-hc27s-bloqueo,html.odc-hc27s-bloqueo body{overflow:hidden !important}
   window.addEventListener('pointerup', function () { arrastre = null; marcoLupa.style.cursor = ''; });
 
   /* ---------- arranque ---------- */
-  var pdf = BASE + (root.getAttribute('data-archivo-pdf') || '');
-  todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
+  var pdf = root.getAttribute('data-archivo-pdf') || '';
+  if (pdf) todos('[data-pdf]').forEach(function (a) { a.setAttribute('href', pdf); });
   doble = mqDoble ? mqDoble.matches : true;
   root.classList.toggle('es-doble', doble);
   calculaVistas();
