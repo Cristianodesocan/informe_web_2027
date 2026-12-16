@@ -123,7 +123,7 @@ completo, justo debajo). Tiene dos partes:
 
 | Carpeta | Qué hay |
 |---|---|
-| `1-subir-a-wordpress/` | **Los 435 archivos que se suben** (unos 54 MB). Del informe, 112 páginas × 3 tamaños (`hc27-…`), su texto (`hc27-texto.txt`) y su PDF. Del suplemento, 32 páginas × 3 tamaños (`hc27s-…`) y su PDF |
+| `1-subir-a-wordpress/` | **Los 435 archivos de materiales** (unos 54 MB). Del informe, 112 páginas × 3 tamaños (`hc27-…`), su texto (`hc27-texto.txt`) y su PDF. Del suplemento, 32 páginas × 3 tamaños (`hc27s-…`) y su PDF. La web los carga desde GitHub (§3); solo hay que subirlos a WordPress si se decide alojarlos allí |
 | `2-pegar-en-divi/` | **Los dos módulos**: `DIVI_informe_presupuestos_2027_visor.html` (81 KB) y `DIVI_suplemento_grandes_tenedores.html` (82 KB) |
 | `2-pegar-en-divi/plan-b/` | Por si Divi corta alguno de los dos (§4) |
 | `index.html` | Página autónoma con los dos módulos y un pie con los PDF, para verla en GitHub Pages o en local. La genera `construir.py` |
@@ -132,7 +132,7 @@ completo, justo debajo). Tiene dos partes:
 | `erratas-detectadas.md` | Erratas e incoherencias de los dos PDF |
 
 **El Escritorio está en iCloud.** macOS puede dejar parte de estos archivos
-solo en la nube. Antes de subirlos, haz clic derecho en
+solo en la nube. Antes de subirlos a ningún sitio, haz clic derecho en
 `1-subir-a-wordpress` y elige «Descargar ahora», para que estén todos en el
 Mac.
 
@@ -150,22 +150,28 @@ prueba con los estilos de Divi).
 
 ## 3. Publicarlo
 
-1. **Subir `1-subir-a-wordpress/` entero, de una vez**, en Medios > Añadir
-   nuevo, arrastrando los 435 archivos. Tienen que caer en la misma carpeta
-   del mes: si se suben en enero, será `/2027/01/` y hay que cambiar la
-   dirección (paso 2).
-   - El PDF del informe pesa 20,5 MB. Comprueba antes el «Tamaño máximo de
+1. **Los materiales ya están publicados.** Los dos módulos cargan sus
+   imágenes, el texto y los PDF desde el repositorio público de GitHub a
+   través de jsDelivr, una red de distribución gratuita:
+   `https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/`.
+   No hay que subir nada a WordPress.
+   - **Van fijados en la etiqueta `v1.0.0`** del repositorio, así que la web
+     no cambia aunque se toque la rama `main`.
+   - **El repositorio tiene que seguir siendo público.** Si se hace privado o
+     se borra, la web se queda sin imágenes ni PDF.
+   - Para **cambiar los materiales**: se regeneran (§6), se suben a `main`,
+     se crea una etiqueta nueva (`git tag -a v1.1.0 -m "…"` y
+     `git push origin v1.1.0`), se cambia la etiqueta en `BASE_PRODUCCION` de
+     `construir/contenido.py`, se reconstruye y se vuelven a pegar los dos
+     módulos.
+2. **Si se prefiere alojarlos en odesocan.org**, se sube
+   `1-subir-a-wordpress/` entero a Medios > Añadir nuevo, o por FTP a
+   `/wp-content/uploads/hola-canarias-2027/`. Después se pone esa carpeta en
+   `BASE_PRODUCCION`, se reconstruye y se vuelven a pegar los módulos.
+   - El PDF del informe pesa 20,5 MB: comprueba antes el «Tamaño máximo de
      archivo» que indica Medios.
-   - Si hay acceso FTP, es más limpio subirlos a
-     `/wp-content/uploads/hola-canarias-2027/`: WordPress no genera
-     miniaturas de más ni renombra nada.
-2. **Comprobar la dirección.** Abre `hc27-p01.webp` en Medios y copia su URL
-   sin el nombre del archivo. Si no es
-   `https://odesocan.org/wp-content/uploads/2026/12/`, cámbiala en
-   `BASE_PRODUCCION` de `construir/contenido.py` (vale para los dos módulos)
-   y reconstruye (§6). Si WordPress ha renombrado algún archivo
-   (`hc27-p01-1.webp`), bórralo y vuelve a subirlo: los lectores buscan los
-   nombres exactos.
+   - Si WordPress renombra algún archivo (`hc27-p01-1.webp`), hay que
+     borrarlo y volver a subirlo: los lectores buscan los nombres exactos.
 3. **La página en Divi**: una sección de **ancho completo** con dos módulos
    **«Código de ancho completo»** seguidos:
    - el visor del informe arriba;
@@ -369,6 +375,10 @@ Sin probar, porque no se puede desde aquí:
 - **La capa de accesibilidad de EqualWeb** encima de los dos módulos.
 - **Google Fonts.** Las fuentes Anton, Playfair Display y Public Sans se
   cargan de Google, como en los demás bloques.
+- **jsDelivr.** Las imágenes, el texto y los PDF se sirven desde jsDelivr,
+  así que ese servicio recibe la dirección IP de quien visita la página, igual
+  que Google con las fuentes. Si se quiere evitar, hay que alojarlos en
+  odesocan.org (§3, paso 2).
 
 Pendiente de revisión humana:
 

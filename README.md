@@ -24,12 +24,13 @@ deployment*, con «Deploy from a branch», la rama `main` y la carpeta `/
 | [`2-pegar-en-divi/DIVI_suplemento_grandes_tenedores.html`](2-pegar-en-divi/DIVI_suplemento_grandes_tenedores.html) | Segundo módulo, justo debajo y en la misma sección: el suplemento (32 páginas) |
 | [`2-pegar-en-divi/plan-b/`](2-pegar-en-divi/plan-b/) | Versiones partidas, por si Divi corta algún módulo al guardarlo |
 
-Los módulos cargan las imágenes, el texto y los PDF desde
-`https://odesocan.org/wp-content/uploads/2026/12/`. Antes de pegarlos hay que
-subir a WordPress todo el contenido de
-[`1-subir-a-wordpress/`](1-subir-a-wordpress/). Si los archivos quedan en otra
-carpeta, se cambia `BASE_PRODUCCION` en `construir/contenido.py` y se
-reconstruye.
+Los módulos cargan las imágenes, el texto y los PDF de
+[`1-subir-a-wordpress/`](1-subir-a-wordpress/) desde este mismo repositorio, a
+través de jsDelivr y fijados en la etiqueta `v1.0.0`:
+`https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/`.
+No hay que subir nada a WordPress, pero **el repositorio tiene que seguir
+siendo público**. Para alojarlos en odesocan.org, se cambia
+`BASE_PRODUCCION` en `construir/contenido.py` y se reconstruye.
 
 Los pasos completos, con las comprobaciones después de publicar y el plan B,
 están en **[LEEME.md](LEEME.md)**.

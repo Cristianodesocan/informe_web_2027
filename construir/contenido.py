@@ -13,9 +13,14 @@ Después de editarlo: python3 construir.py
 
 TOTAL_PAGINAS = 112
 
-# Dirección de producción de la carpeta «1-subir-a-wordpress/» una vez subida.
-# Si se sube por la biblioteca de medios en otro mes, cambia el /2026/12/.
-BASE_PRODUCCION = "https://odesocan.org/wp-content/uploads/2026/12/"
+# Desde dónde cargan los dos módulos de Divi sus imágenes, su texto y sus PDF.
+# Ahora se sirven desde el repositorio público de GitHub a través de jsDelivr,
+# fijados en la etiqueta v1.0.0: así la web no cambia aunque se toque la rama main.
+# Si cambian los materiales de «1-subir-a-wordpress/», se crea una etiqueta nueva
+# (git tag -a v1.1.0 ... y git push origin v1.1.0), se cambia aquí y se reconstruye.
+# Si algún día se suben a WordPress, aquí va su carpeta, por ejemplo
+# "https://odesocan.org/wp-content/uploads/2026/12/".
+BASE_PRODUCCION = "https://cdn.jsdelivr.net/gh/Cristianodesocan/informe_web_2027@v1.0.0/1-subir-a-wordpress/"
 
 PDF = "hc27-informe-presupuestos-2027.pdf"
 TEXTO = "hc27-texto.txt"
